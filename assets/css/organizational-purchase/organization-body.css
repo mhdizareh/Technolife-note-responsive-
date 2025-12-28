@@ -1,0 +1,305 @@
+div.body{
+    width: 1330px;
+    margin: 5px auto;
+    margin-bottom: 20px;
+
+}
+div.body>div.columns{
+    margin-bottom: -12px;
+    width: 886px;
+    height: 1776px;
+    padding: 12px;
+    line-height: 1.5;
+    font-family: IRANYekanXVF ;
+}
+div.body>div.columns>h1{
+    display: inline-block;
+    width: 100%;
+    height: 30px;
+    font-variation-settings: "wght" 600;
+    color: #22668f;
+    font-family: IRANYekanXVF ;
+    font-size: 23px !important;
+    line-height: 30px;
+    margin-bottom: 10px;
+    margin-top: -10px;
+    text-align:right ;
+}
+div.body>div.columns>p.first{
+    width: 100%;
+    height: 40px;
+    line-height: 40px;
+    color: #4a4a4a;
+    font-family: IRANYekanXVF ; 
+}
+div.body>div.columns>h2{
+    display: inline-block;
+    color: #b07e2c;
+    font-variation-settings: "wght" 600;
+    margin-bottom: 12px;
+    padding: 0 0 6px 0;
+    margin-top: 24px;
+    font-family: IRANYekanXVF ;
+    font-size: 20px;
+}
+div.body>div.columns>div.underline{
+    background-color: #196ec0;
+    width: 270px;
+    height: 2px;
+
+}
+div.body>div.columns>table{
+    width: 862px;
+    height: 103px;
+    margin-top: 36px;
+    margin-bottom: 24px;
+    background-color: #f5f5f5;
+}
+div.body>div.columns>table>tbody>tr{
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+div.body>div.columns>table>tbody>tr>td>span.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background-color: #196ec0;
+  border-radius: 50%;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+div.body>div.columns>table>tbody>tr>td{
+    display: inline-block;
+    width: 428px;
+    height: 100%;
+    padding: 10px;
+    vertical-align: middle;
+    position: relative;
+    top: 15px;
+    font-family: IRANYekanXVF ;
+}
+div.body>div.columns>div.more{
+    width: 100%;
+    height: 48px;
+}
+div.body>div.columns>div.more>a{
+        font-family: IRANYekanXVF ;
+        color: #196ec0;
+        text-decoration: underline;
+}
+div.body>div.columns>div.form{
+    width: 862px;
+    height: 770px;
+
+}
+div.body>div.columns>div.form>form>p.one{
+width: 100%;
+height: 96px;
+color: #4a4a4a;
+    font-family: IRANYekanXVF ;
+}
+div.body>div.columns>div.form>form>p>input{
+    display: inline-block;
+    width: 100%;
+    height: 44px;
+    margin: 6px 0px;
+    padding: 10px;
+    border: 2px solid #ededed;
+    margin-top: 20px;
+    border-radius: 3px !important;
+}
+div.body>div.columns>div.form>form>p.two{
+width: 100%;
+height: 96px;
+}
+div.body>div.columns>div.form>form>p.two>span{
+    position: relative;
+    top: 10px;
+    color: #4a4a4a;
+    font-family: IRANYekanXVF ;
+}
+div.body>div.columns>div.form>form>p.diffrent{
+    width: 100%;
+    height: 80px;
+}
+div.body>div.columns>div.form>form>p.different>span{
+    position: relative;
+    display: inline-block;
+    top: 10px;
+    color: #4a4a4a;
+    font-family: IRANYekanXVF ;
+    font-size: 15px;
+}
+div.body>div.columns>div.form>form>p.different>select{
+    font-family: IRANYekanXVF ;
+}
+div.body>div.columns>div.form>form>p.three{
+width: 100%;
+height: 96px;
+}
+div.body>div.columns>div.form>form>p.three>span{
+    display: block;
+    position: relative;
+    top: 10px;
+    color: #4a4a4a;
+    font-family: IRANYekanXVF ;
+}
+input#mobile{
+    position: relative;
+    top: 8px;
+}
+
+div.body>div.columns>div.form>form>p.four{
+    width: 100%;
+    height: 228px;
+
+}
+div.body>div.columns>div.form>form>p.four>span{
+    position: relative;
+    display: block;
+    top: 20px;
+    color: #4a4a4a;
+    font-family: IRANYekanXVF ;
+    font-size: 15px;
+}
+div.body>div.columns>div.form>form>p.four>textarea{
+    position: relative;
+    display: inline-block;
+    width: 301px;
+    height:172px ;
+    top: 35px;
+    resize: none;
+}
+div.body>div.columns>div.form>form>p.button{
+    width: 100%;
+    height: 93px;
+    display: inline-block;
+}
+div.body>div.columns>div.form>form>p.button>input{
+    width: 100%;
+    margin: 5px 0px;
+    margin-top: 20px;
+    background-color: #F26F6F;
+    color: #fff;
+    font-variation-settings: "wght" 700;
+    font-family: IRANYekanXVF ;
+    padding: 7px;
+    border-radius: 3px;
+    font-size: 19px;
+    border: 2px solid #F26F6F;
+}
+/* assasdasdasd */
+
+
+
+
+
+
+
+
+
+
+
+
+div.body > div.columns > h2 {
+  /* width: 272.33px; */
+  height: 71px;
+  margin: 24px 0 0 0;
+  padding-bottom: 6px;
+  font-family:IRANYekanXVF ;
+  color: #b07e2c;
+  line-height: 71px;
+  font-size: 21px;
+}
+div.body > div.columns > div.line {
+  width: 270px;
+  height: 2px;
+  background-color: rgb(25, 110, 192);
+}
+div.body > div.columns > div.line1 {
+  width: 320px;
+  height: 2px;
+  background-color: rgb(25, 110, 192);
+}
+div.body > div.columns >div.box {
+  width: 862.66px;
+  height: 103px;
+  margin: 30px 0;
+  border-width: none;
+}
+div.body > div.columns > div.box > div.inbox {
+  width: 862.66px;
+  height: 103px;
+}
+div.body
+  > div.columns
+  > div.box
+  > div.inbox
+  > div.grid {
+  width: 862.66px;
+  height: 103px;
+  background-color: rgb(245, 245, 245);
+  display: inline-block;
+}
+div.body
+  > div.columns
+  > div.box
+  > div.inbox
+  > div.no-color {
+  background-color: white;
+}
+div.body
+  > div.columns
+  > div.box
+  > div.inbox
+  > div.grid
+  > ul {
+  width: 862.66px;
+  height: 103px;
+  padding: 10px 0 10px 10px;
+  line-height: 50px;
+  display: inline-block;
+}
+div.body
+  > div.columns
+  > div.box
+  > div.inbox
+  > div.grid
+  > ul
+  > li {
+  width: 411.33px;
+  height: 58px;
+  margin-bottom: 25px;
+  position: relative;
+  display: inline-block;
+}
+div.body
+  > div.columns
+  > div.box
+  > div.inbox
+  > div.grid
+  > ul
+  > li {
+  width: 411.33px;
+  height: 58px;
+  padding: 5px 0;
+  vertical-align: middle;
+  font-family: IRANYekanXVF;
+  padding-right: 30px;
+}
+div.body
+  > div.columns
+  > div.box
+  > div.inbox
+  > div.grid
+  > ul
+  > li
+  > svg {
+  width: 40px;
+  height: 40px;
+  vertical-align: middle;
+  position: absolute;
+  right: 0;
+  top: 10px;
+}

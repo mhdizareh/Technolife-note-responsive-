@@ -1,0 +1,71 @@
+article.introduction {
+  width: 1600px;
+  height: 376px;
+  max-height: none;
+  padding-top: 32px;
+  border-top: 1px solid rgb(215 222 224 / 1);
+  font-family: yekanBakh;
+  margin: 62px auto;
+}
+
+article.introduction > div.text {
+  width: 1600px;
+  max-height: 295px;
+  overflow: hidden;
+  border-radius: 5px;
+  color: #666;
+  font-size: 14px;
+  font-family: inherit;
+  margin-bottom: 20px;
+  position: relative;
+  line-height: 2.5;
+  transition: max-height 0.5s ease;
+}
+article.introduction > div.text > h1 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+  line-height: 2.5;
+}
+article.introduction > div.text > p {
+  color: #5f5f5f;
+  font-size: inherit;
+  line-height: 2.5;
+}
+article.introduction > div.text > p > a {
+  color: #14a0de;
+  font-size: inherit;
+}
+
+article.introduction > div.text > h2 {
+  width: 1600px;
+  height: 40px;
+  font-size: 16px;
+  margin-bottom: 8px;
+  font-weight: 600;
+  margin-top: 20px;
+  line-height: 2.5;
+  color: #333;
+}
+article.introduction > div.summary {
+  width: 1600px;
+  height: 28px;
+}
+article.introduction > div.summary > a {
+  display: inline-block;
+  width: 111px;
+  height: 28px;
+}
+article.introduction > div.summary > a > p {
+  display: inline-block;
+  font-size: 18px;
+  line-height: 28px;
+  color: rgb(34 60 120 / 1);
+  font-weight: 500 !important;
+  font-family: yekanbakhbb;
+}
+article.introduction > div.summary > a > svg {
+  display: inline-block;
+  position: absolute;
+}

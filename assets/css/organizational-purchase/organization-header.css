@@ -1,0 +1,101 @@
+header.org {
+  width: 100%;
+  height: 82px;
+  padding: 16px 0;
+  box-shadow: 0 1px 10px rgba(128, 128, 128, 0.24);
+}
+header.org > div.header {
+  width: 1330px;
+  height: 50px;
+  margin: 0 auto;
+}
+header.org > div.header > div.main {
+  width: 1330px;
+  height: 50px;
+  position: relative;
+}
+header.org > div.header > div.main > div.logo {
+  width: 160px;
+  height: 50px;
+  display: inline-block;
+  margin-left: 50px;
+}
+header.org > div.header > div.main > div.logo > a {
+  width: 160px;
+  height: 50px;
+  display: inline-block;
+}
+header.org > div.header > div.main > nav {
+  width: 864.9px;
+  height: 48px;
+  display: inline-block;
+  line-height: 48px;
+  position: relative;
+}
+header.org > div.header > div.main > nav > ul {
+  width: 864.9px;
+  height: 48px;
+  display: inline-block;
+  position: absolute;
+  top: 0;
+}
+header.org > div.header > div.main > nav > ul > li {
+  height: 48px;
+  display: inline-block;
+  padding: 10px;
+  line-height: 48px;
+  vertical-align: top;
+  line-height: 25px;
+}
+header.org > div.header > div.main > nav > ul > li > a {
+  height: 24px;
+  display: inline-block;
+  direction: rtl;
+  font-family: IRANYekanXVF;
+  font-size: 16px;
+  color: #212121;
+  transition: 300ms;
+}
+header.org > div.header > div.main > nav > ul > li > a > svg {
+  width: 13px;
+  height: 13px;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 2px;
+}
+header.org > div.header > div.main > nav > ul > li.end {
+  background-color: #92caff;
+  border-radius: 10px;
+}
+header.org > div.header > div.main > nav > ul > li.end:hover > a {
+  color: #b0882c;
+}
+header.org > div.header > div.main > form {
+  width: 207px;
+  height: 42px;
+  display: inline-block;
+  position: absolute;
+  left: 10px;
+  top: 5px;
+}
+header.org > div.header > div.main > form > input {
+  width: 207px;
+  height: 42px;
+  border: none;
+  border-radius: 8px;
+  display: inline-block;
+  background-color: rgb(240, 240, 240);
+  vertical-align: middle;
+  padding: 12px 48px 12px 0;
+}
+header.org > div.header > div.main > form >svg{
+  position: absolute;
+  right: 10px;
+  top: 8.5px;
+}
+header.org > div.header > div.main > form > input::placeholder {
+  color: #9c9d9e;
+  font-family: IRANYekanXVF;
+  font-size: 14px;
+  font-weight: 400;
+}

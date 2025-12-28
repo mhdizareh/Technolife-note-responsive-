@@ -1,0 +1,1179 @@
+main {
+  width: 100%;
+  height: auto;
+  margin-top: 14px;
+}
+main > div.body {
+  width: 1600px;
+  margin: 0px auto;
+}
+main > div.body > nav.page-name {
+  width: 1600px;
+  height: 25px;
+}
+main > div.body > nav.page-name > ul {
+  width: 100%;
+  height: 25px;
+  margin-bottom: 9px;
+}
+main > div.body > nav.page-name > ul > li {
+  display: inline-block;
+}
+main > div.body > nav.page-name > ul > li > a.first {
+  width: 120px;
+  height: 25px;
+  font-size: 12px;
+  line-height: 25px;
+  white-space: nowrap;
+  font-weight: 400;
+  color: rgb(122 138 174 / 1);
+}
+main > div.body > nav.page-name > ul > span {
+  margin: 0px 3px;
+  color: rgb(122 138 174 / 1);
+}
+main > div.body > nav.page-name > ul > li > a.second {
+  width: 120px;
+  height: 25px;
+  font-size: 12px;
+  line-height: 25px;
+  white-space: nowrap;
+  font-weight: 400;
+  color: rgb(0 0 2 / 1);
+}
+main > div.body > div.button {
+  width: 1600px;
+  height: 30px;
+  margin-top: 10px;
+}
+main > div.body > div.button > a {
+  display: inline-block;
+  width: 132px;
+  height: 30px;
+  background-color: #fff;
+  border: 1px solid rgb(206 208 208 / 1);
+  font-size: 12px;
+  line-height: 16px;
+  color: rgb(102 102 102 / 1);
+  border-radius: 6px;
+  font-family: yekanbakhbb;
+  padding: 5px 24px;
+  white-space: nowrap;
+}
+
+/* satrt main */
+
+main > div.body > div.main {
+  width: 1600px;
+  margin: 0 auto;
+  margin-top: 32px;
+  display: inline-block;
+}
+main > div.body > div.main > div.gift {
+  width: 1600px;
+  margin: 0 auto;
+  display: inline-block;
+}
+main > div.body > div.main > div.gift > ul {
+  width: 1600px;
+  height: 6500px;
+  margin: 0 auto;
+  display: inline-block;
+  position: relative;
+}
+main > div.body > div.main > div.gift > ul > li.filter {
+  width: 266px;
+  height: 6500px;
+  position: absolute;
+  top: 0;
+}
+main > div.body > div.main > div.gift > ul > li > div.aside {
+  width: 266px;
+  height: 6500px;
+  display: inline-block;
+}
+main > div.body > div.main > div.gift > ul > li > div.aside > aside {
+  width: 266px;
+  height: 255px;
+  padding-bottom: 16px;
+  position: sticky;
+  top: 192px;
+  border: 1px solid rgb(206 208 208);
+  border-radius: 8px;
+  display: inline-block;
+}
+main > div.body > div.main > div.gift > ul > li > div.aside > aside > div.head {
+  width: 264px;
+  height: 49px;
+  border-bottom: 1px solid rgb(206 208 208);
+  padding: 12px 14px 12px 12px;
+  position: relative;
+}
+
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.aside
+  > aside
+  > div.head
+  > svg {
+  width: 20px;
+  height: 20px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.aside
+  > aside
+  > div.head
+  > p {
+  height: 20px;
+  display: inline-block;
+  vertical-align: middle;
+  line-height: 20px;
+  position: absolute;
+  top: 12px;
+  left: 185px;
+  font-family: yekanbakhbb;
+  font-size: 14px;
+  color: rgb(33 33 33);
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.aside
+  > aside
+  > div.head
+  > a
+  > svg.arrow {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  top: 12px;
+  left: 12px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.aside
+  > aside
+  > div.head
+  > a
+  > svg.line {
+  width: 30px;
+  height: 30px;
+  position: absolute;
+  top: 7.5px;
+  left: 0.5px;
+}
+main > div.body > div.main > div.gift > ul > li > div.aside > aside > div.body {
+  width: 264px;
+  height: 188px;
+  padding: 0 12px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.aside
+  > aside
+  > div.body
+  > div.row1 {
+  width: 236px;
+  height: 56px;
+  padding: 20px 0 16px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.aside
+  > aside
+  > div.body
+  > div.row1
+  > div {
+  width: 236px;
+  height: 20px;
+  position: relative;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.aside
+  > aside
+  > div.body
+  > div.row1
+  > div
+  > div.title {
+  width: 105px;
+  height: 20px;
+  display: inline-block;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.aside
+  > aside
+  > div.body
+  > div.row1
+  > div
+  > div.title
+  > p {
+  width: 105px;
+  height: 20px;
+  font-family: yekanbakhbb;
+  font-size: 14px;
+  color: rgb(51 51 51);
+  font-weight: 500;
+  display: inline-block;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.aside
+  > aside
+  > div.body
+  > div.row1
+  > div
+  > div.check {
+  display: inline-block;
+  width: 22px;
+  height: 14px;
+  vertical-align: middle;
+  position: absolute;
+  top: 2px;
+  left: 0;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.aside
+  > aside
+  > div.body
+  > div.row1
+  > div
+  > div.check
+  > div.checkbox {
+  display: inline-block;
+  width: 22px;
+  height: 14px;
+  border: 1px solid rgb(102 102 102);
+  border-radius: 9999px;
+  cursor: pointer;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.aside
+  > aside
+  > div.body
+  > div.row1
+  > div
+  > div.check
+  > div.checkbox
+  > div.circle {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border: 1px solid rgb(102 102 102);
+  border-radius: 50%;
+  position: absolute;
+  top: 3.5px;
+  left: 3px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.aside
+  > aside
+  > div.body
+  > div.row1
+  > div
+  > div.check
+  > div.checkbox:active
+  > div.circle {
+  position: absolute;
+  top: 4px;
+  right: 3px;
+  background-color: #fff;
+  cursor: pointer;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.aside
+  > aside
+  > div.body
+  > div.row1
+  > div
+  > div.check
+  > div.checkbox:active {
+  background-color: rgb(34, 60, 120);
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.aside
+  > aside
+  > div.body
+  > div.row2 {
+  width: 236px;
+  height: 132px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.aside
+  > aside
+  > div.body
+  > div.row2
+  > div.row2-1 {
+  width: 236px;
+  height: 44px;
+  padding: 10px 0;
+  line-height: 44px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.aside
+  > aside
+  > div.body
+  > div.row2
+  > div.row2-1
+  > a
+  > div {
+  width: 236px;
+  height: 24px;
+  position: relative;
+}
+
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.aside
+  > aside
+  > div.body
+  > div.row2
+  > div.row2-1
+  > a
+  > div
+  > div.title {
+  width: 100px;
+  height: 20px;
+  display: inline-block;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.aside
+  > aside
+  > div.body
+  > div.row2
+  > div.row2-1
+  > a
+  > div
+  > div.title
+  > p {
+  width: 100px;
+  display: inline-block;
+  height: 20px;
+  font-family: yekanbakhbb;
+  font-size: 14px;
+  position: absolute;
+  right: 0;
+  top: -10px;
+  color: rgb(51 51 51);
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.aside
+  > aside
+  > div.body
+  > div.row2
+  > div.row2-1
+  > a
+  > div
+  > svg.sub {
+  position: absolute;
+  left: 0;
+  top: 3px;
+}
+
+/* start */
+main > div.body > div.main > div.gift > ul > li.card {
+  width: 1302px;
+  height: 6500px;
+  position: absolute;
+  top: 0;
+  right: 266px;
+  margin-right: 32px;
+}
+main > div.body > div.main > div.gift > ul > li > div.cards {
+  width: 1302px;
+  height: 3000px;
+  display: inline-block;
+}
+main > div.body > div.main > div.gift > ul > li > div.cards > div.type {
+  width: 1302px;
+  height: 72px;
+  padding-bottom: 24px;
+}
+main > div.body > div.main > div.gift > ul > li > div.cards > div.type {
+  width: 1302px;
+  height: 48px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.cards
+  > div.type
+  > div.main
+  > div.nav {
+  width: 1302px;
+  height: 48px;
+  padding: 0 14px 0 24px;
+  display: inline-block;
+  position: relative;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.cards
+  > div.type
+  > div.main {
+  width: 1302px;
+  height: 48px;
+  background-color: rgb(233, 236, 242);
+  border-radius: 8px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.cards
+  > div.type
+  > div.main
+  > div.nav
+  > nav {
+  width: 490.04px;
+  height: 48px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.cards
+  > div.type
+  > div.main
+  > div.nav
+  > nav
+  > div.order {
+  width: 65px;
+  height: 20px;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 25px;
+  position: relative;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.cards
+  > div.type
+  > div.main
+  > div.nav
+  > nav
+  > div.order
+  > p {
+  width: 32.13px;
+  height: 16px;
+  display: inline-block;
+  vertical-align: middle;
+  color: rgb(33 33 33);
+  font-family: yekanbakhbb;
+  font-size: 14px;
+  margin-right: 7px;
+  position: absolute;
+  top: 0;
+  right: 20px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.cards
+  > div.type
+  > div.main
+  > div.nav
+  > nav
+  > ul {
+  width: 396px;
+  height: 48px;
+  display: inline-block;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.cards
+  > div.type
+  > div.main
+  > div.nav
+  > nav
+  > ul
+  > li {
+  height: 48px;
+  display: inline-block;
+
+  margin-left: 16px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.cards
+  > div.type
+  > div.main
+  > div.nav
+  > nav
+  > ul
+  > li
+  > a {
+  height: 48px;
+  display: inline-block;
+  font-family: yekanbakh;
+  font-size: 12px;
+  padding: 16px 0;
+  color: rgb(33 33 33);
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.cards
+  > div.type
+  > div.main
+  > div.nav
+  > nav
+  > ul
+  > li
+  > a.important {
+  color: rgb(0 75 104);
+  font-family: yekanbakhbb;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.cards
+  > div.type
+  > div.main
+  > div.nav
+  > div.item {
+  width: 33.41px;
+  height: 16px;
+  display: inline-block;
+  position: absolute;
+  top: 15px;
+  left: 24px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li
+  > div.cards
+  > div.type
+  > div.main
+  > div.nav
+  > div.item
+  > p {
+  width: 33.41px;
+  height: 16px;
+  display: inline-block;
+  font-family: yekanbakh;
+  font-size: 12px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card {
+  width: 1302px;
+  height: 5000px;
+  padding-top: 8px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items {
+  width: 1302px;
+  height: 482.5px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items
+  > tbody {
+  width: 1302px;
+  height: 482.5px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items
+  > ul {
+  width: 1302px;
+  height: 482.5px;
+  margin-top: 10px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items
+  > ul
+  > li {
+  display: inline-block;
+  width: 249.98px;
+  height: 482.5px;
+  background-color: #fff;
+  padding-top: 52px;
+  position: relative;
+  border-radius: 10px;
+  margin-left: 5px;
+  box-shadow: 0px 0px 6.5px rgba(128, 128, 128, 0.284);
+  margin-bottom: 10px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items
+  > ul
+  > li.lastli {
+  margin-left: 0px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items
+  > ul
+  > li
+  > div.img {
+  width: 247.98px;
+  height: 206px;
+  margin-bottom: 22px;
+  position: absolute;
+  top: 52px;
+  left: calc(50% - 247.98px / 2);
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items
+  > ul
+  > li
+  > div.img
+  > div.imgcard {
+  width: 206px;
+  height: 206px;
+  margin: 0 auto;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items
+  > ul
+  > li
+  > div.img
+  > div.imgcard
+  > a {
+  width: 206px;
+  height: 206px;
+  margin: 0 auto;
+  display: inline-block;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items
+  > ul
+  > li
+  > div.img
+  > div.imgcard
+  > a
+  > img {
+  width: 206px;
+  height: 206px;
+  margin: 0 auto;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items
+  > ul
+  > li
+  > div.caption {
+  width: 247.98px;
+  height: 113px;
+  padding: 10px 16px 0;
+  position: absolute;
+  top: 280px;
+  left: calc(50% - 247.98px / 2);
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items
+  > ul
+  > li
+  > div.caption
+  > a {
+  width: 215.98px;
+  height: 75px;
+  display: inline-block;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items
+  > ul
+  > li
+  > div.caption
+  > a
+  > h4 {
+  width: 215.98px;
+  height: 75px;
+  font-family: yekanBakhEn;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  line-height: 30px;
+  color: rgb(33 33 33 / 1);
+  font-weight: 550;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items
+  > ul
+  > li
+  > div.caption
+  > div.score {
+  width: 215.98px;
+  height: 20px;
+  margin-top: 8px;
+  position: absolute;
+  top: 75px;
+  left: calc(50% - 215.98px / 2);
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items
+  > ul
+  > li
+  > div.caption
+  > div.score
+  > div.svg {
+  width: 32.26px;
+  height: 18px;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items
+  > ul
+  > li
+  > div.caption
+  > div.score
+  > div.svg
+  > p {
+  width: 18.26px;
+  height: 18px;
+  position: absolute;
+  top: 0px;
+  left: 5px;
+  font-family: yekanbakhbb;
+  font-size: 14px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items
+  > ul
+  > li
+  > div.caption
+  > div.score
+  > div.svg
+  > svg {
+  position: absolute;
+  top: 5px;
+  left: 28px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items
+  > ul
+  > li
+  > div.price {
+  width: 247.98px;
+  height: 87.5px;
+  padding-top: 24px;
+  position: absolute;
+  top: 393px;
+  left: calc(50% - 247.98px / 2);
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items
+  > ul
+  > li
+  > div.price
+  > div.amount {
+  width: 247.98px;
+  height: 63.5px;
+  padding: 0 0 42px 16px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items
+  > ul
+  > li
+  > div.price
+  > div.amount
+  > p {
+  width: 110px;
+  height: 21.5px;
+  position: absolute;
+  top: 24px;
+  left: 16px;
+  font-family: yekanbakhbb;
+  font-weight: 550;
+  color: rgb(33 33 33);
+  font-size: 22px;
+}
+main
+  > div.body
+  > div.main
+  > div.gift
+  > ul
+  > li.card
+  > div.cards
+  > div.gift-card
+  > div.items
+  > ul
+  > li
+  > div.price
+  > div.amount
+  > p
+  > span {
+  width: 25.89px;
+  height: 18px;
+  margin-right: 4px;
+  font-family: yekanbakhbb;
+  color: rgb(33 33 33);
+  font-size: 12px;
+}
+main > div.body > button {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: rgb(34 60 120);
+  outline: 2px solid rgb(34 60 120);
+  outline-offset: 1px;
+  transition: 200ms;
+  position: fixed;
+  left: 45px;
+  bottom: 120px;
+  border: 1px solid white;
+}
+main > div.body > button:hover {
+  width: 162.13px;
+  height: 52px;
+  border-radius: 50px;
+}
+main > div.body > button:hover > a > div.svg > svg {
+  position: absolute;
+  left: 8px;
+  top: 7px;
+  transition: 200ms;
+}
+main > div.body > button > a > div.svg > svg {
+  position: absolute;
+  left: 8px;
+  top: 7px;
+}
+main > div.body > button > a > div.svg > div.back {
+  visibility: hidden;
+}
+main > div.body > button:hover > a > div.svg > div.back {
+  visibility: visible;
+}
+main > div.body > button > a > div.svg > div.back > p {
+  font-family: yekanbakhbb;
+  font-size: 15px;
+  color: white;
+  position: absolute;
+  right: 30px;
+  top: 12px;
+}
+
+section.introduction {
+  width: 84%;
+  height: 376px;
+  margin: 0 auto;
+  margin-top: 62px;
+  padding: 32px 0px 0px;
+  border-top: 1px solid gray;
+}
+section.introduction > div.full {
+  width: 100%;
+  height: 295px;
+  margin-bottom: 20px;
+}
+section.introduction > div.full > div.main {
+  width: 100%;
+}
+section.introduction > div.full > div.main > h1 {
+  width: 100%;
+  height: 40px;
+  margin-bottom: 8px;
+  font-family: yekanbakh;
+  font-size: 16px;
+  line-height: 40px;
+}
+section.introduction > div.full > div.main > p {
+  font-family: yekanbakh;
+  font-size: 14px;
+  line-height: 36px;
+  color: #5f5f5f !important;
+}
+section.introduction > div.full > div.types {
+  width: 100%;
+}
+section.introduction > div.full > div.types > h2 {
+  width: 100%;
+  height: 40px;
+  margin: 20px 0 8px 0;
+  font-family: yekanbakh;
+  font-size: 16px;
+  line-height: 40px;
+}
+section.introduction > div.full > div.types > p {
+  width: 100%;
+  font-family: yekanbakh;
+  font-size: 14px;
+  line-height: 36px;
+  color: #5f5f5f !important;
+}
+section.introduction > div.more {
+  width: 100%;
+  height: 28px;
+  line-height: 28px;
+  display: inline-block;
+}
+section.introduction > div.more > a > p {
+  width: 86.6px;
+  height: inherit;
+  font-family: yekanbakhbb;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 28px;
+  display: inline-block;
+  color: #223c78;
+}
+section.introduction > div.more > a > svg {
+  display: inline-block;
+  vertical-align: middle;
+  color: #223c78;
+}
+a.color {
+  color: #14a0de;
+}

@@ -1,0 +1,122 @@
+section.top-phone {
+  width: 1600px;
+  height: 256px;
+  margin: 0px auto;
+  position: relative;
+}
+section.top-phone > h2 {
+  width: 1600px;
+  height: 24px;
+  position: absolute;
+  font-size: 26px;
+  color: rgb(0 0 2 / 1);
+  line-height: 24px;
+  font-weight: 600;
+  text-align: center;
+  font-family: yekanBakh;
+}
+section.top-phone > ul.best-phone {
+  width: 100%;
+  height: 232px;
+  padding-top: 24px;
+  position: relative;
+}
+section.top-phone > ul.best-phone > li.phone1 {
+  width: 180px;
+  height: 208px;
+  align-items: center;
+  position: absolute;
+  right: 258px;
+  margin-left: 46px;
+}
+section.top-phone > ul.best-phone > li.phone2 {
+  width: 180px;
+  height: 208px;
+  align-items: center;
+  position: absolute;
+  right: 484px;
+  margin-left: 46px;
+}
+section.top-phone > ul.best-phone > li.phone3 {
+  width: 180px;
+  height: 208px;
+  align-items: center;
+  position: absolute;
+  right: 710px;
+  margin-left: 46px;
+}
+section.top-phone > ul.best-phone > li.phone4 {
+  width: 180px;
+  height: 208px;
+  align-items: center;
+  position: absolute;
+  right: 936px;
+  margin-left: 46px;
+}
+section.top-phone > ul.best-phone > li.phone5 {
+  width: 180px;
+  height: 208px;
+  align-items: center;
+  position: absolute;
+  left: 258px;
+}
+section.top-phone > ul.best-phone > li.phone1 > img {
+  width: 180px;
+  height: 180px;
+  cursor: pointer;
+  vertical-align: middle;
+}
+section.top-phone > ul.best-phone > li.phone1 > a {
+  color: rgb(0 0 2 / 1);
+  font-size: 18px;
+  line-height: 28px;
+  text-align: center;
+  font-weight: 500;
+  font-family: yekanBakh;
+  position: relative;
+  right: 54.5px;
+}
+section.top-phone > ul.best-phone > li.phone2 > a {
+  color: rgb(0 0 2 / 1);
+  font-size: 18px;
+  line-height: 28px;
+  text-align: center;
+  font-weight: 500;
+  font-family: yekanBakh;
+  position: relative;
+  right: 74px;
+  bottom: 10px;
+}
+section.top-phone > ul.best-phone > li.phone3 > a {
+  color: rgb(0 0 2 / 1);
+  font-size: 18px;
+  line-height: 28px;
+  text-align: center;
+  font-weight: 500;
+  font-family: yekanBakh;
+  position: relative;
+  right: 70px;
+  bottom: 10px;
+}
+section.top-phone > ul.best-phone > li.phone4 > a {
+  color: rgb(0 0 2 / 1);
+  font-size: 18px;
+  line-height: 28px;
+  text-align: center;
+  font-weight: 500;
+  font-family: yekanBakh;
+  position: relative;
+  right: 82px;
+  bottom: 10px;
+}
+section.top-phone > ul.best-phone > li.phone5 > a {
+  color: rgb(0 0 2 / 1);
+  font-size: 18px;
+  line-height: 28px;
+  text-align: center;
+  font-weight: 500;
+  font-family: yekanBakh;
+  position: relative;
+  right: 60.5px;
+  bottom: 10px;
+}

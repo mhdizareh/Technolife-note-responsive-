@@ -1,0 +1,25 @@
+section.banner {
+  width: 100%;
+  height: 440px;
+}
+section.banner > div.banner-head > div.swiper-button-next {
+  width: 32px;
+  height: 32px;
+  background-color: none !important;
+}
+section.banner > div.banner-head > div.swiper-button-next > div.icon-next {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  box-shadow: 4px 4px 10px rgba(87, 86, 86, 0.455);
+}
+section.banner > div.head > div.swiper-button-prev {
+  width: 32px;
+  height: 32px;
+}
+section.banner > div.banner-head > div.swiper-button-prev > div.icon-prev {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  box-shadow: 4px 4px 10px rgba(87, 86, 86, 0.455);
+}

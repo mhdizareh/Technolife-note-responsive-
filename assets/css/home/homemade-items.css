@@ -1,0 +1,934 @@
+section.homemade-products {
+  width: 1600px;
+  height: 466px;
+  margin: 0 auto;
+  margin-bottom: 80px;
+  position: relative;
+}
+section.homemade-products > h2 {
+  display: inline-block;
+  width: 1600px;
+  height: 50px;
+  padding-bottom: 16px;
+  align-items: center;
+}
+section.homemade-products > h2 > span.first {
+  color: rgb(0 0 2 / 1);
+  font-weight: 600px;
+  font-size: 22px;
+  font-family: yekanBakh;
+}
+section.homemade-products > h2 > span.second {
+  color: rgb(0 5 17 / 1);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 400 !important;
+  font-family: yekanBakh;
+  position: absolute;
+  top: 6px;
+  right: 105px;
+}
+section.homemade-products > div.main {
+  width: 1600px;
+  height: 416px;
+  padding-left: 32px;
+  padding-right: 32px;
+}
+
+section.homemade-products > div.main > ul {
+  width: 1536px;
+  height: 416px;
+}
+section.homemade-products > div.main > ul > div.pad {
+  width: 207px;
+  height: 209px;
+  position: relative;
+  display: inline-block;
+  border-bottom: 1px solid #f0f0f0;
+  border-left: 1px solid #f0f0f0;
+}
+section.homemade-products > div.main > ul > div.pad > li {
+  width: 156px;
+  height: 156px;
+  background-color: rgb(20 160 222 / 1);
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  margin: 18px 18px;
+}
+section.homemade-products > div.main > ul > div.pad > li > a {
+  display: inline-block;
+  width: 156px;
+  height: 156px;
+}
+section.homemade-products > div.main > ul > div.pad > li > a > div.img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+section.homemade-products > div.main > ul > div.pad > li > a > div.img > img {
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  vertical-align: middle;
+}
+
+/* ggggggggggggggg */
+section.homemade-products > div.main > ul > div.pad2 {
+  width: 224px;
+  height: 209px;
+  position: relative;
+  display: inline-block;
+  border-bottom: 1px solid #f0f0f0;
+  border-left: 1px solid #f0f0f0;
+  right: -2.5px;
+  top: 17px;
+}
+section.homemade-products > div.main > ul > div.pad2 > li {
+  width: 156px;
+  height: 156px;
+  background-color: rgb(20 160 222 / 1);
+  border-radius: 10px;
+  overflow: hidden;
+  position: absolute;
+  margin-left: 34px;
+  margin-right: 34px;
+  margin-top: 18.5px;
+}
+section.homemade-products > div.main > ul > div.pad2 > li > a {
+  display: inline-block;
+  width: 156px;
+  height: 156px;
+}
+section.homemade-products > div.main > ul > div.pad2 > li > a > div.img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+section.homemade-products > div.main > ul > div.pad2 > li > a > div.img > img {
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  vertical-align: middle;
+}
+/* 3333 */
+section.homemade-products > div.main > ul > div.pad3 {
+  width: 224px;
+  height: 209px;
+  position: relative;
+  display: inline-block;
+  border-bottom: 1px solid #f0f0f0;
+  border-left: 1px solid #f0f0f0;
+  right: -5px;
+  top: 17px;
+}
+section.homemade-products > div.main > ul > div.pad3 > li {
+  width: 156px;
+  height: 156px;
+  background-color: rgb(20 160 222 / 1);
+  border-radius: 10px;
+  overflow: hidden;
+  position: absolute;
+  margin-left: 34px;
+  margin-right: 34px;
+  margin-top: 18.5px;
+}
+section.homemade-products > div.main > ul > div.pad3 > li > a {
+  display: inline-block;
+  width: 156px;
+  height: 156px;
+}
+section.homemade-products > div.main > ul > div.pad3 > li > a > div.img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+section.homemade-products > div.main > ul > div.pad3 > li > a > div.img > img {
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  vertical-align: middle;
+}
+/* 4444 */
+section.homemade-products > div.main > ul > div.pad4 {
+  width: 224px;
+  height: 209px;
+  position: relative;
+  display: inline-block;
+  border-bottom: 1px solid #f0f0f0;
+  border-left: 1px solid #f0f0f0;
+  right: -8px;
+  top: 17px;
+}
+section.homemade-products > div.main > ul > div.pad4 > li {
+  width: 156px;
+  height: 156px;
+  background-color: rgb(20 160 222 / 1);
+  border-radius: 10px;
+  overflow: hidden;
+  position: absolute;
+  margin-left: 34px;
+  margin-right: 34px;
+  margin-top: 18.5px;
+}
+section.homemade-products > div.main > ul > div.pad4 > li > a {
+  display: inline-block;
+  width: 156px;
+  height: 156px;
+}
+section.homemade-products > div.main > ul > div.pad4 > li > a > div.img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+section.homemade-products > div.main > ul > div.pad4 > li > a > div.img > img {
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  vertical-align: middle;
+}
+/* 555 */
+section.homemade-products > div.main > ul > div.pad5 {
+  width: 224px;
+  height: 209px;
+  position: relative;
+  display: inline-block;
+  border-bottom: 1px solid #f0f0f0;
+  border-left: 1px solid #f0f0f0;
+  right: -10px;
+  top: 17px;
+}
+section.homemade-products > div.main > ul > div.pad5 > li {
+  width: 156px;
+  height: 156px;
+  background-color: rgb(20 160 222 / 1);
+  border-radius: 10px;
+  overflow: hidden;
+  position: absolute;
+  margin-left: 34px;
+  margin-right: 34px;
+  margin-top: 18.5px;
+}
+section.homemade-products > div.main > ul > div.pad5 > li > a {
+  display: inline-block;
+  width: 156px;
+  height: 156px;
+}
+section.homemade-products > div.main > ul > div.pad5 > li > a > div.img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+section.homemade-products > div.main > ul > div.pad5 > li > a > div.img > img {
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  vertical-align: middle;
+}
+/* 666 */
+section.homemade-products > div.main > ul > div.pad6 {
+  width: 224px;
+  height: 209px;
+  position: relative;
+  display: inline-block;
+  border-bottom: 1px solid #f0f0f0;
+  border-left: 1px solid #f0f0f0;
+  right: -13px;
+  top: 17px;
+}
+section.homemade-products > div.main > ul > div.pad6 > li {
+  width: 156px;
+  height: 156px;
+  background-color: rgb(20 160 222 / 1);
+  border-radius: 10px;
+  overflow: hidden;
+  position: absolute;
+  margin-left: 34px;
+  margin-right: 34px;
+  margin-top: 18.5px;
+}
+section.homemade-products > div.main > ul > div.pad6 > li > a {
+  display: inline-block;
+  width: 156px;
+  height: 156px;
+}
+section.homemade-products > div.main > ul > div.pad6 > li > a > div.img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+section.homemade-products > div.main > ul > div.pad6 > li > a > div.img > img {
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  vertical-align: middle;
+}
+/* 777 */
+section.homemade-products > div.main > ul > div.pad7 {
+  width: 207px;
+  height: 209px;
+  position: absolute;
+  display: inline-block;
+  border-bottom: 1px solid #f0f0f0;
+  left: 34px;
+  top: 67px;
+}
+section.homemade-products > div.main > ul > div.pad7 > li {
+  width: 156px;
+  height: 156px;
+  background-color: rgb(20 160 222 / 1);
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  margin: 18px 18px;
+  margin-right: 33px;
+}
+section.homemade-products > div.main > ul > div.pad7 > li > a {
+  display: inline-block;
+  width: 156px;
+  height: 156px;
+}
+section.homemade-products > div.main > ul > div.pad7 > li > a > div.img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+section.homemade-products > div.main > ul > div.pad7 > li > a > div.img > img {
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  vertical-align: middle;
+}
+/* 2-1 */
+section.homemade-products > div.main > ul > div.pad2-1 {
+  width: 207px;
+  height: 209px;
+  position: relative;
+  display: inline-block;
+  border-left: 1px solid #f0f0f0;
+  top: -17px;
+}
+section.homemade-products > div.main > ul > div.pad2-1 > li {
+  width: 156px;
+  height: 156px;
+  background-color: rgb(20 160 222 / 1);
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  margin: 18px 18px;
+}
+section.homemade-products > div.main > ul > div.pad2-1 > li > a {
+  display: inline-block;
+  width: 156px;
+  height: 156px;
+}
+section.homemade-products > div.main > ul > div.pad2-1 > li > a > div.img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+section.homemade-products
+  > div.main
+  > ul
+  > div.pad2-1
+  > li
+  > a
+  > div.img
+  > img {
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  vertical-align: middle;
+}
+/* 2-2 */
+section.homemade-products > div.main > ul > div.pad2-2 {
+  width: 224px;
+  height: 209px;
+  position: relative;
+  display: inline-block;
+  border-left: 1px solid #f0f0f0;
+  right: -2.5px;
+}
+section.homemade-products > div.main > ul > div.pad2-2 > li {
+  width: 156px;
+  height: 156px;
+  background-color: rgb(20 160 222 / 1);
+  border-radius: 10px;
+  overflow: hidden;
+  position: absolute;
+  margin-left: 34px;
+  margin-right: 34px;
+  margin-top: 18.5px;
+}
+section.homemade-products > div.main > ul > div.pad2-2 > li > a {
+  display: inline-block;
+  width: 156px;
+  height: 156px;
+}
+section.homemade-products > div.main > ul > div.pad2-2 > li > a > div.img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+section.homemade-products
+  > div.main
+  > ul
+  > div.pad2-2
+  > li
+  > a
+  > div.img
+  > img {
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  vertical-align: middle;
+}
+/* 2-3 */
+section.homemade-products > div.main > ul > div.pad2-3 {
+  width: 224px;
+  height: 209px;
+  position: relative;
+  display: inline-block;
+  border-left: 1px solid #f0f0f0;
+  right: -5px;
+}
+section.homemade-products > div.main > ul > div.pad2-3 > li {
+  width: 156px;
+  height: 156px;
+  background-color: rgb(20 160 222 / 1);
+  border-radius: 10px;
+  overflow: hidden;
+  position: absolute;
+  margin-left: 34px;
+  margin-right: 34px;
+  margin-top: 18.5px;
+}
+section.homemade-products > div.main > ul > div.pad2-3 > li > a {
+  display: inline-block;
+  width: 156px;
+  height: 156px;
+}
+section.homemade-products > div.main > ul > div.pad-23 > li > a > div.img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+section.homemade-products
+  > div.main
+  > ul
+  > div.pad2-3
+  > li
+  > a
+  > div.img
+  > img {
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  vertical-align: middle;
+}
+/* 2-4 */
+section.homemade-products > div.main > ul > div.pad2-4 {
+  width: 224px;
+  height: 209px;
+  position: relative;
+  display: inline-block;
+  border-left: 1px solid #f0f0f0;
+  right: -8px;
+}
+section.homemade-products > div.main > ul > div.pad2-4 > li {
+  width: 156px;
+  height: 156px;
+  background-color: rgb(20 160 222 / 1);
+  border-radius: 10px;
+  overflow: hidden;
+  position: absolute;
+  margin-left: 34px;
+  margin-right: 34px;
+  margin-top: 18.5px;
+}
+section.homemade-products > div.main > ul > div.pad2-4 > li > a {
+  display: inline-block;
+  width: 156px;
+  height: 156px;
+}
+section.homemade-products > div.main > ul > div.pad2-4 > li > a > div.img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+section.homemade-products
+  > div.main
+  > ul
+  > div.pad2-4
+  > li
+  > a
+  > div.img
+  > img {
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  vertical-align: middle;
+}
+/* 2-5 */
+section.homemade-products > div.main > ul > div.pad2-5 {
+  width: 224px;
+  height: 209px;
+  position: relative;
+  display: inline-block;
+  border-left: 1px solid #f0f0f0;
+  right: -10px;
+}
+section.homemade-products > div.main > ul > div.pad2-5 > li {
+  width: 156px;
+  height: 156px;
+  background-color: rgb(20 160 222 / 1);
+  border-radius: 10px;
+  overflow: hidden;
+  position: absolute;
+  margin-left: 34px;
+  margin-right: 34px;
+  margin-top: 18.5px;
+}
+section.homemade-products > div.main > ul > div.pad2-5 > li > a {
+  display: inline-block;
+  width: 156px;
+  height: 156px;
+}
+section.homemade-products > div.main > ul > div.pad2-5 > li > a > div.img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+section.homemade-products
+  > div.main
+  > ul
+  > div.pad2-5
+  > li
+  > a
+  > div.img
+  > img {
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  vertical-align: middle;
+}
+/* 666 */
+section.homemade-products > div.main > ul > div.pad2-6 {
+  width: 224px;
+  height: 209px;
+  position: relative;
+  display: inline-block;
+  border-left: 1px solid #f0f0f0;
+  right: -13px;
+}
+section.homemade-products > div.main > ul > div.pad2-6 > li {
+  width: 156px;
+  height: 156px;
+  background-color: rgb(20 160 222 / 1);
+  border-radius: 10px;
+  overflow: hidden;
+  position: absolute;
+  margin-left: 34px;
+  margin-right: 34px;
+  margin-top: 18.5px;
+}
+section.homemade-products > div.main > ul > div.pad2-6 > li > a {
+  display: inline-block;
+  width: 156px;
+  height: 156px;
+}
+section.homemade-products > div.main > ul > div.pad2-6 > li > a > div.img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+section.homemade-products
+  > div.main
+  > ul
+  > div.pad2-6
+  > li
+  > a
+  > div.img
+  > img {
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  vertical-align: middle;
+}
+/* 777 */
+section.homemade-products > div.main > ul > div.pad2-7 {
+  width: 207px;
+  height: 209px;
+  position: absolute;
+  display: inline-block;
+  left: 34px;
+  top: 276px;
+}
+section.homemade-products > div.main > ul > div.pad2-7 > li {
+  width: 156px;
+  height: 156px;
+  background-color: rgb(20 160 222 / 1);
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  margin: 18px 18px;
+  margin-right: 33px;
+}
+section.homemade-products > div.main > ul > div.pad2-7 > li > a {
+  display: inline-block;
+  width: 156px;
+  height: 156px;
+}
+section.homemade-products > div.main > ul > div.pad2-7 > li > a > div.img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+section.homemade-products
+  > div.main
+  > ul
+  > div.pad2-7
+  > li
+  > a
+  > div.img
+  > img {
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  vertical-align: middle;
+}
+/* hover1 */
+
+section.homemade-products > div.main > ul > div.pad > li > div.caption {
+  width: 156px;
+  height: 38px;
+  background-color: rgb(27, 53, 112);
+  position: absolute;
+  bottom: -100%;
+  transition: 150ms;
+}
+section.homemade-products > div.main > ul > div.pad > li > div.caption > p {
+  color: rgb(255 255 255 / 1);
+  line-height: 38px;
+  font-weight: 600;
+  font-size: 16px;
+  padding-top: 1px;
+  text-align: center;
+}
+section.homemade-products > div.main > ul > div.pad > li:hover > div.caption {
+  bottom: 0px;
+}
+/* hover2 */
+section.homemade-products > div.main > ul > div.pad2 > li > div.caption {
+  width: 156px;
+  height: 38px;
+  background-color: rgb(27, 53, 112);
+  position: absolute;
+  bottom: -100%;
+  transition: 150ms;
+}
+section.homemade-products > div.main > ul > div.pad2 > li > div.caption > p {
+  color: rgb(255 255 255 / 1);
+  line-height: 38px;
+  font-weight: 600;
+  font-size: 16px;
+  padding-top: 1px;
+  text-align: center;
+}
+section.homemade-products > div.main > ul > div.pad2 > li:hover > div.caption {
+  bottom: 0px;
+}
+/* hover3 */
+section.homemade-products > div.main > ul > div.pad3 > li > div.caption {
+  width: 156px;
+  height: 38px;
+  background-color: rgb(27, 53, 112);
+  position: absolute;
+  bottom: -100%;
+  transition: 150ms;
+}
+section.homemade-products > div.main > ul > div.pad3 > li > div.caption > p {
+  color: rgb(255 255 255 / 1);
+  line-height: 38px;
+  font-weight: 600;
+  font-size: 16px;
+  padding-top: 1px;
+  text-align: center;
+}
+section.homemade-products > div.main > ul > div.pad3 > li:hover > div.caption {
+  bottom: 0px;
+}
+/* hover4 */
+section.homemade-products > div.main > ul > div.pad4 > li > div.caption {
+  width: 156px;
+  height: 38px;
+  background-color: rgb(27, 53, 112);
+  position: absolute;
+  bottom: -100%;
+  transition: 150ms;
+}
+section.homemade-products > div.main > ul > div.pad4 > li > div.caption > p {
+  color: rgb(255 255 255 / 1);
+  line-height: 38px;
+  font-weight: 600;
+  font-size: 16px;
+  padding-top: 1px;
+  text-align: center;
+}
+section.homemade-products > div.main > ul > div.pad4 > li:hover > div.caption {
+  bottom: 0px;
+}
+/* hover5 */
+section.homemade-products > div.main > ul > div.pad5 > li > div.caption {
+  width: 156px;
+  height: 38px;
+  background-color: rgb(27, 53, 112);
+  position: absolute;
+  bottom: -100%;
+  transition: 150ms;
+}
+section.homemade-products > div.main > ul > div.pad5 > li > div.caption > p {
+  color: rgb(255 255 255 / 1);
+  line-height: 38px;
+  font-weight: 600;
+  font-size: 16px;
+  padding-top: 1px;
+  text-align: center;
+}
+section.homemade-products > div.main > ul > div.pad5 > li:hover > div.caption {
+  bottom: 0px;
+}
+/* hover6 */
+section.homemade-products > div.main > ul > div.pad6 > li > div.caption {
+  width: 156px;
+  height: 38px;
+  background-color: rgb(27, 53, 112);
+  position: absolute;
+  bottom: -100%;
+  transition: 150ms;
+}
+section.homemade-products > div.main > ul > div.pad6 > li > div.caption > p {
+  color: rgb(255 255 255 / 1);
+  line-height: 38px;
+  font-weight: 600;
+  font-size: 16px;
+  padding-top: 1px;
+  text-align: center;
+}
+section.homemade-products > div.main > ul > div.pad6 > li:hover > div.caption {
+  bottom: 0px;
+}
+/* hover7 */
+section.homemade-products > div.main > ul > div.pad7 > li > div.caption {
+  width: 156px;
+  height: 38px;
+  background-color: rgb(27, 53, 112);
+  position: absolute;
+  bottom: -100%;
+  transition: 150ms;
+}
+section.homemade-products > div.main > ul > div.pad7 > li > div.caption > p {
+  color: rgb(255 255 255 / 1);
+  line-height: 38px;
+  font-weight: 600;
+  font-size: 16px;
+  padding-top: 1px;
+  text-align: center;
+}
+section.homemade-products > div.main > ul > div.pad7 > li:hover > div.caption {
+  bottom: 0px;
+}
+/* hover2-1 */
+section.homemade-products > div.main > ul > div.pad2-1 > li > div.caption {
+  width: 156px;
+  height: 38px;
+  background-color: rgb(27, 53, 112);
+  position: absolute;
+  bottom: -100%;
+  transition: 150ms;
+}
+section.homemade-products > div.main > ul > div.pad2-1 > li > div.caption > p {
+  color: rgb(255 255 255 / 1);
+  line-height: 38px;
+  font-weight: 600;
+  font-size: 16px;
+  padding-top: 1px;
+  text-align: center;
+}
+section.homemade-products
+  > div.main
+  > ul
+  > div.pad2-1
+  > li:hover
+  > div.caption {
+  bottom: 0px;
+}
+/* hover2-2 */
+section.homemade-products > div.main > ul > div.pad2-2 > li > div.caption {
+  width: 156px;
+  height: 38px;
+  background-color: rgb(27, 53, 112);
+  position: absolute;
+  bottom: -100%;
+  transition: 150ms;
+}
+section.homemade-products > div.main > ul > div.pad2-2 > li > div.caption > p {
+  color: rgb(255 255 255 / 1);
+  line-height: 38px;
+  font-weight: 600;
+  font-size: 16px;
+  padding-top: 1px;
+  text-align: center;
+}
+section.homemade-products
+  > div.main
+  > ul
+  > div.pad2-2
+  > li:hover
+  > div.caption {
+  bottom: 0px;
+}
+/* hover2-3 */
+section.homemade-products > div.main > ul > div.pad2-3 > li > div.caption {
+  width: 156px;
+  height: 38px;
+  background-color: rgb(27, 53, 112);
+  position: absolute;
+  bottom: -100%;
+  transition: 150ms;
+}
+section.homemade-products > div.main > ul > div.pad2-3 > li > div.caption > p {
+  color: rgb(255 255 255 / 1);
+  line-height: 38px;
+  font-weight: 600;
+  font-size: 16px;
+  padding-top: 1px;
+  text-align: center;
+}
+section.homemade-products
+  > div.main
+  > ul
+  > div.pad2-3
+  > li:hover
+  > div.caption {
+  bottom: 0px;
+}
+/* hover2-4 */
+section.homemade-products > div.main > ul > div.pad2-4 > li > div.caption {
+  width: 156px;
+  height: 38px;
+  background-color: rgb(27, 53, 112);
+  position: absolute;
+  bottom: -100%;
+  transition: 150ms;
+}
+section.homemade-products > div.main > ul > div.pad2-4 > li > div.caption > p {
+  color: rgb(255 255 255 / 1);
+  line-height: 38px;
+  font-weight: 600;
+  font-size: 16px;
+  padding-top: 1px;
+  text-align: center;
+}
+section.homemade-products
+  > div.main
+  > ul
+  > div.pad2-4
+  > li:hover
+  > div.caption {
+  bottom: 0px;
+}
+/* hover2-5 */
+section.homemade-products > div.main > ul > div.pad2-5 > li > div.caption {
+  width: 156px;
+  height: 38px;
+  background-color: rgb(27, 53, 112);
+  position: absolute;
+  bottom: -100%;
+  transition: 150ms;
+}
+section.homemade-products > div.main > ul > div.pad2-5 > li > div.caption > p {
+  color: rgb(255 255 255 / 1);
+  line-height: 38px;
+  font-weight: 600;
+  font-size: 16px;
+  padding-top: 1px;
+  text-align: center;
+}
+section.homemade-products
+  > div.main
+  > ul
+  > div.pad2-5
+  > li:hover
+  > div.caption {
+  bottom: 0px;
+}
+/* hover2-6 */
+section.homemade-products > div.main > ul > div.pad2-6 > li > div.caption {
+  width: 156px;
+  height: 38px;
+  background-color: rgb(27, 53, 112);
+  position: absolute;
+  bottom: -100%;
+  transition: 150ms;
+}
+section.homemade-products > div.main > ul > div.pad2-6 > li > div.caption > p {
+  color: rgb(255 255 255 / 1);
+  line-height: 38px;
+  font-weight: 600;
+  font-size: 16px;
+  padding-top: 1px;
+  text-align: center;
+}
+section.homemade-products
+  > div.main
+  > ul
+  > div.pad2-6
+  > li:hover
+  > div.caption {
+  bottom: 0px;
+}
+/* hover2-7 */
+section.homemade-products > div.main > ul > div.pad2-7 > li > div.caption {
+  width: 156px;
+  height: 38px;
+  background-color: rgb(27, 53, 112);
+  position: absolute;
+  bottom: -100%;
+  transition: 150ms;
+}
+section.homemade-products > div.main > ul > div.pad2-7 > li > div.caption > p {
+  color: rgb(255 255 255 / 1);
+  line-height: 38px;
+  font-weight: 600;
+  font-size: 16px;
+  padding-top: 1px;
+  text-align: center;
+}
+section.homemade-products
+  > div.main
+  > ul
+  > div.pad2-7
+  > li:hover
+  > div.caption {
+  bottom: 0px;
+}
+
+section.www {
+  width: 1600px;
+  height: 600px;
+}

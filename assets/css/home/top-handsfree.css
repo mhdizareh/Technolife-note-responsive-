@@ -1,0 +1,191 @@
+section.top-handsfree {
+  width: 1600px;
+  height: 256px;
+  margin: 0 auto;
+  margin-bottom: 62px;
+  position: relative;
+}
+section.top-handsfree > h2 {
+  font-size: 26px;
+  color: rgb(0 0 2 / 1);
+  width: 1600px;
+  height: 24px;
+  text-align: center;
+  font-family: yekanBakh;
+  line-height: 24px;
+  font-weight: 600;
+}
+section.top-handsfree > ul.best-handsfree {
+  width: 1600px;
+  height: 232px;
+  padding-top: 24px;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree1 {
+  width: 180px;
+  height: 208px;
+  align-items: center;
+  display: inline-block;
+  margin-right: 32px;
+  margin-left: 46px;
+  position: relative;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree1 > img {
+  width: 180px;
+  height: 180px;
+  cursor: pointer;
+  vertical-align: middle;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree1 > a {
+  position: absolute;
+  font-family: yekanBakh;
+  bottom: 0px;
+  right: 52px;
+  color: rgb(0 0 2 / 1);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 500;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree2 {
+  width: 180px;
+  height: 208px;
+  align-items: center;
+  display: inline-block;
+  margin-left: 46px;
+  position: absolute;
+  right: 258px;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree2 > img {
+  width: 180px;
+  height: 180px;
+  cursor: pointer;
+  vertical-align: middle;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree2 > a {
+  position: absolute;
+  bottom: 0px;
+  right: 72px;
+  color: rgb(0 0 2 / 1);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 500;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree3 {
+  width: 180px;
+  height: 208px;
+  align-items: center;
+  display: inline-block;
+  margin-left: 46px;
+  position: absolute;
+  right: 484px;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree3 > img {
+  width: 180px;
+  height: 180px;
+  cursor: pointer;
+  vertical-align: middle;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree3 > a {
+  position: absolute;
+  bottom: 0px;
+  right: 61px;
+  color: rgb(0 0 2 / 1);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 500;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree4 {
+  width: 180px;
+  height: 208px;
+  align-items: center;
+  display: inline-block;
+  margin-left: 46px;
+  position: absolute;
+  right: 710px;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree4 > img {
+  width: 180px;
+  height: 180px;
+  cursor: pointer;
+  vertical-align: middle;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree4 > a {
+  position: absolute;
+  bottom: 0px;
+  right: 79px;
+  color: rgb(0 0 2 / 1);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 500;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree5 {
+  width: 180px;
+  height: 208px;
+  align-items: center;
+  display: inline-block;
+  margin-left: 46px;
+  position: absolute;
+  right: 936px;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree5 > img {
+  width: 180px;
+  height: 180px;
+  cursor: pointer;
+  vertical-align: middle;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree5 > a {
+  position: absolute;
+  bottom: 0px;
+  right: 55px;
+  color: rgb(0 0 2 / 1);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 500;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree6 {
+  width: 180px;
+  height: 208px;
+  align-items: center;
+  display: inline-block;
+  margin-left: 46px;
+  position: absolute;
+  right: 1162px;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree6 > img {
+  width: 180px;
+  height: 180px;
+  cursor: pointer;
+  vertical-align: middle;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree6 > a {
+  position: absolute;
+  bottom: 0px;
+  right: 67px;
+  color: rgb(0 0 2 / 1);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 500;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree7 {
+  width: 180px;
+  height: 208px;
+  align-items: center;
+  display: inline-block;
+  margin-left: 32px;
+  position: absolute;
+  right: 1388px;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree7 > img {
+  width: 180px;
+  height: 180px;
+  cursor: pointer;
+  vertical-align: middle;
+}
+section.top-handsfree > ul.best-handsfree > li.handsfree7 > a {
+  position: absolute;
+  bottom: 0px;
+  right: 77px;
+  color: rgb(0 0 2 / 1);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 500;
+}

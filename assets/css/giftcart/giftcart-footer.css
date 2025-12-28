@@ -1,0 +1,716 @@
+footer {
+  width: 1878px;
+  height: 1163px;
+  background-image: linear-gradient(90deg, #0079b1, #1b3570);
+  border-radius: 30px;
+  overflow: hidden;
+  margin-top: 62px;
+  margin: 16px auto;
+}
+footer > div.footer {
+  width: 1600px;
+  height: 1027px;
+  margin: 0px auto;
+}
+/* header */
+footer > div.footer > div.header {
+  width: 1600px;
+  height: 137px;
+  padding-top: 72px;
+  position: relative;
+}
+footer > div.footer > div.header > img {
+  display: inline-block;
+  width: 174px;
+  height: 65px;
+  object-fit: cover;
+}
+footer > div.footer > div.header > div.button {
+  display: inline-block;
+  width: 180px;
+  height: 50px;
+  position: absolute;
+  left: 0px;
+}
+footer > div.footer > div.header > div.button > button {
+  display: inline-block;
+  width: 100%;
+  height: 48px;
+  padding: 16px;
+  padding-left: 32px;
+  padding-right: 32px;
+  border: 0px solid;
+  border-radius: 8px;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+}
+footer > div.footer > div.header > div.button > button > svg {
+  position: absolute;
+  right: 32px;
+  top: 10px;
+}
+footer > div.footer > div.header > div.button > button > span {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 18px;
+  color: rgb(37 58 86 / 1);
+  padding-top: 4px;
+  position: absolute;
+  top: 13px;
+  left: 40px;
+}
+footer > div.footer > div.main {
+  width: 1600px;
+  height: 489px;
+  padding-bottom: 42px;
+  padding-top: 50px;
+  margin-top: 42px;
+  border-top: 1px solid;
+  border-color: #ffffff80 !important;
+}
+footer > div.footer > div.main > div.items {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+footer > div.footer > div.main > div.items > nav {
+  display: inline-block;
+  width: 253px;
+  height: 396px;
+  margin-left: 10px;
+  position: relative;
+}
+footer > div.footer > div.main > div.items > nav > strong {
+  display: inline-block;
+  position: absolute;
+  line-height: 2rem;
+  font-weight: 600;
+  font-size: 20px;
+  color: #fff;
+}
+footer > div.footer > div.main > div.items > nav > div.titles {
+  display: inline-block;
+  position: absolute;
+  top: 32px;
+  padding-top: 24px;
+  width: 253px;
+  height: 364px;
+}
+footer > div.footer > div.main > div.items > nav > div.titles > a {
+  display: block;
+  color: rgb(240, 240, 240);
+  line-height: 22px;
+  font-weight: 500;
+  font-size: 14px;
+  padding-bottom: 12px;
+  font-family: yekanbakhbb;
+}
+footer > div.footer > div.communication {
+  width: 1600px;
+  height: 228.5px;
+  margin: 0px auto;
+  padding-bottom: 42px;
+  border-top: 1px solid #ffffff80;
+}
+footer > div.footer > div.communication > nav {
+  width: 1600px;
+  height: 185.5px;
+  padding-top: 54px;
+  position: relative;
+}
+footer > div.footer > div.communication > nav > div.us {
+  width: 522px;
+  height: 131.5px;
+  display: inline-block;
+  position: absolute;
+}
+footer > div.footer > div.communication > nav > div.us > p {
+  line-height: 28px;
+  font-size: 18px;
+  margin-bottom: 22px;
+  color: #fff;
+  font-weight: 500;
+  font-family: yekanbakhbb;
+  display: inline-block;
+}
+footer > div.footer > div.communication > nav > div.us > div.phone {
+  width: 522px;
+  height: 22px;
+  margin-bottom: 16px;
+  white-space: nowrap;
+  position: relative;
+}
+footer > div.footer > div.communication > nav > div.us > div.phone > p {
+  line-height: 22px;
+  font-weight: 500;
+  font-size: 14px;
+  font-family: yekanbakhbb;
+  color: #fff;
+  display: inline-block;
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.us
+  > div.phone
+  > span.first {
+  display: inline-block;
+  font-size: 16px;
+  line-height: 24.5px;
+  font-family: yekanbakhbb;
+  position: absolute;
+  right: 40px;
+  color: #fff;
+  cursor: pointer;
+}
+footer > div.footer > div.communication > nav > div.us > div.phone > span {
+  display: inline-block;
+  font-size: 16px;
+  line-height: 24.5px;
+  font-family: yekanbakhbb;
+  position: absolute;
+  right: 125px;
+  color: #fff;
+  cursor: pointer;
+}
+
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.us
+  > div.phone
+  > span.second {
+  display: inline-block;
+  font-size: 16px;
+  line-height: 24.5px;
+  font-family: yekanbakhbb;
+  position: absolute;
+  color: #fff;
+  right: 135px;
+}
+footer > div.footer > div.communication > nav > div.us > div.email {
+  width: 522px;
+  height: 24.5px;
+  margin-bottom: 16px;
+}
+footer > div.footer > div.communication > nav > div.us > div.email > p {
+  line-height: 22px;
+  font-weight: 500;
+  font-size: 14px;
+  font-family: yekanbakhbb;
+  color: #fff;
+  display: inline-block;
+}
+footer > div.footer > div.communication > nav > div.us > div.email > span {
+  font-size: 16px;
+  line-height: 24.5px;
+  font-family: yekanbakhbb;
+  color: #fff;
+  position: relative;
+  right: 10px;
+}
+footer > div.footer > div.communication > nav > div.media {
+  width: 523px;
+  height: 131.5px;
+  display: inline-block;
+  position: absolute;
+  right: 539px;
+}
+footer > div.footer > div.communication > nav > div.media > div.items {
+  width: 224px;
+  height: 131.5px;
+  position: relative;
+}
+footer > div.footer > div.communication > nav > div.media > div.items > p {
+  font-size: 18px;
+  line-height: 28px;
+  color: #fff;
+  font-family: yekanbakhbb;
+  font-weight: 500;
+  text-align: right;
+  display: inline-block;
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.media
+  > div.items
+  > div.logo {
+  width: 224px;
+  height: 32px;
+  margin-top: 12px;
+  display: inline-block;
+  white-space: nowrap;
+  position: relative;
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.media
+  > div.items
+  > div.logo
+  > a {
+  display: inline-block;
+  height: 32px;
+  position: absolute;
+  top: 0px;
+  /* margin-left: 32px; */
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.media
+  > div.items
+  > div.logo
+  > a
+  > img {
+  width: 32px;
+  height: 32px;
+  filter: grayscale(100%) brightness(10);
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.media
+  > div.items
+  > div.logo
+  > a
+  > img:hover {
+  filter: none;
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.media
+  > div.items
+  > div.logo
+  > a.second {
+  display: inline-block;
+  height: 32px;
+  position: absolute;
+  top: 0px;
+  right: 64px;
+  /* margin-left: 32px; */
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.media
+  > div.items
+  > div.logo
+  > a.second
+  > img {
+  width: 32px;
+  height: 32px;
+  filter: grayscale(100%) brightness(10);
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.media
+  > div.items
+  > div.logo
+  > a.second
+  > img:hover {
+  filter: none;
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.media
+  > div.items
+  > div.logo
+  > a.third {
+  display: inline-block;
+  height: 32px;
+  position: absolute;
+  top: 0px;
+  right: 128px;
+  /* margin-left: 32px; */
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.media
+  > div.items
+  > div.logo
+  > a.third
+  > img {
+  width: 32px;
+  height: 32px;
+  filter: grayscale(100%) brightness(10);
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.media
+  > div.items
+  > div.logo
+  > a.third
+  > img:hover {
+  filter: none;
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.media
+  > div.items
+  > div.logo
+  > a.fourth {
+  display: inline-block;
+  height: 32px;
+  position: absolute;
+  top: 0px;
+  right: 192px;
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.media
+  > div.items
+  > div.logo
+  > a.fourth
+  > img {
+  width: 32px;
+  height: 32px;
+  filter: grayscale(100%) brightness(10);
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.media
+  > div.items
+  > div.logo
+  > a.fourth
+  > img:hover {
+  filter: none;
+}
+footer > div.footer > div.communication > nav > div.download {
+  width: 522px;
+  height: 131.5px;
+  display: inline-block;
+  position: absolute;
+  left: 0px;
+  padding-left: 46px;
+}
+footer > div.footer > div.communication > nav > div.download > div.main {
+  width: 476px;
+  height: 131.5px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  position: relative;
+}
+footer > div.footer > div.communication > nav > div.download > div.main > p {
+  display: inline-block;
+  line-height: 28px;
+  font-size: 18px;
+  color: #fff;
+  font-weight: 500;
+  font-family: yekanbakhbb;
+  text-align: right;
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.download
+  > div.main
+  > div.items {
+  width: 476px;
+  height: 48px;
+  margin: 12px;
+  position: relative;
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.download
+  > div.main
+  > div.items
+  > a.first {
+  display: inline-block;
+  width: 148px;
+  height: 48px;
+  padding: 8px;
+  background-color: #fff;
+  border-radius: 4px;
+  text-align: center;
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.download
+  > div.main
+  > div.items
+  > a.first
+  > img {
+  object-fit: contain;
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.download
+  > div.main
+  > div.items
+  > a.second {
+  display: inline-block;
+  width: 148px;
+  height: 48px;
+  padding: 8px;
+  background-color: #fff;
+  border-radius: 4px;
+  text-align: center;
+  position: absolute;
+  right: 164px;
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.download
+  > div.main
+  > div.items
+  > a.second
+  > img {
+  object-fit: contain;
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.download
+  > div.main
+  > div.items
+  > a.third {
+  display: inline-block;
+  width: 148px;
+  height: 48px;
+  padding: 8px;
+  background-color: #fff;
+  border-radius: 4px;
+  text-align: center;
+  position: absolute;
+  right: 328px;
+}
+footer
+  > div.footer
+  > div.communication
+  > nav
+  > div.download
+  > div.main
+  > div.items
+  > a.third
+  > img {
+  object-fit: contain;
+}
+footer > div.footer > div.symbols {
+  width: 1600px;
+  height: 131px;
+  margin: 0px auto;
+  border-top: 1px solid #ffffff80;
+}
+footer > div.footer > div.symbols > nav {
+  width: 100%;
+  height: 130px;
+  padding-top: 54px;
+}
+footer > div.footer > div.symbols > nav > div.techno {
+  width: 1000px;
+  height: 76px;
+  display: inline-block;
+  position: relative;
+}
+footer > div.footer > div.symbols > nav > div.techno > a.first {
+  display: inline-block;
+  width: 120px;
+  height: 38.25px;
+  position: absolute;
+  top: 0px;
+}
+footer > div.footer > div.symbols > nav > div.techno > a.first > img {
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+footer > div.footer > div.symbols > nav > div.techno > a.second {
+  display: inline-block;
+  width: 120px;
+  height: 38.25px;
+  position: absolute;
+  top: 0px;
+  right: 155px;
+}
+footer > div.footer > div.symbols > nav > div.techno > a.second > img {
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+footer > div.footer > div.symbols > nav > div.techno > a.third {
+  display: inline-block;
+  width: 120px;
+  height: 38.25px;
+  position: absolute;
+  top: 0px;
+  right: 307px;
+}
+footer > div.footer > div.symbols > nav > div.techno > a.third > img {
+  display: inline-block;
+  width: 100%;
+  height: 32px;
+  object-fit: cover;
+}
+footer > div.footer > div.symbols > nav > div.titles {
+  display: inline-block;
+  width: 523px;
+  height: 76px;
+  position: relative;
+  right: 73px;
+}
+footer > div.footer > div.symbols > nav > div.titles > a.first {
+  display: inline-block;
+  width: 76px;
+  height: 76px;
+  background-color: #fff;
+  border-radius: 6px;
+  padding: 0px 8px;
+  overflow: hidden;
+  position: relative;
+}
+footer > div.footer > div.symbols > nav > div.titles > a.first > img {
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  left: calc(50% - 60px / 2);
+  top: calc(50% - 60px / 2);
+}
+footer > div.footer > div.symbols > nav > div.titles > a.second {
+  display: inline-block;
+  position: relative;
+  padding: 0px 8px;
+  width: 76px;
+  height: 76px;
+  background-color: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-right: 32px;
+  margin-left: 32px;
+}
+footer > div.footer > div.symbols > nav > div.titles > a.second > img {
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  object-fit: contain;
+  left: calc(50% - 60px / 2);
+  top: calc(50% - 60px / 2);
+}
+footer > div.footer > div.symbols > nav > div.titles > a.third {
+  display: inline-block;
+  position: relative;
+  width: 76px;
+  height: 76px;
+  background-color: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  text-align: center;
+  margin-left: 32px;
+}
+footer > div.footer > div.symbols > nav > div.titles > a.third > img {
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  object-fit: contain;
+  left: calc(50% - 60px / 2);
+  top: calc(50% - 60px / 2);
+}
+footer > div.footer > div.symbols > nav > div.titles > a.fourth {
+  display: inline-block;
+  position: relative;
+  width: 76px;
+  height: 76px;
+  background-color: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  text-align: center;
+  margin-left: 32px;
+}
+footer > div.footer > div.symbols > nav > div.titles > a.fourth > img {
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  object-fit: contain;
+  left: calc(50% - 60px / 2);
+  top: calc(50% - 60px / 2);
+}
+footer > div.footer > div.symbols > nav > div.titles > a.fifth {
+  display: inline-block;
+  position: relative;
+  width: 76px;
+  height: 76px;
+  background-color: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  text-align: center;
+}
+footer > div.footer > div.symbols > nav > div.titles > a.fifth > img {
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  object-fit: contain;
+  left: calc(50% - 60px / 2);
+  top: calc(50% - 60px / 2);
+}
+
+footer > div.end {
+  width: 1878px;
+  height: 80px;
+  padding-bottom: 30px;
+  padding-top: 30px;
+  align-items: center;
+  margin-top: 56px;
+  position: relative;
+  text-align: center;
+}
+footer > div.end > span {
+  /* width: 61px;
+  height: 21px; */
+  line-height: 20px;
+  font-size: 16px;
+  margin-left: 12px;
+  font-weight: 600px;
+  color: #fff;
+  font-family: yekanbakhbb;
+  text-align: center;
+  display: inline-block;
+  position: absolute;
+  right: 730px;
+}
+footer > div.end > p {
+  line-height: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+  font-family: yekanbakhbb;
+  position: absolute;
+  right: 802px;
+}

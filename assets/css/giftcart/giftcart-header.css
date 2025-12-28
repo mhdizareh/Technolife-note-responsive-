@@ -1,0 +1,209 @@
+header {
+  width: 100%;
+  height: 192px;
+  position: sticky;
+  top: 0;
+  background-color: #fff;
+  z-index: 9999999;
+  
+  border-bottom: 1px solid #d7dee0;
+}
+header > section.top_header {
+  width: 100%;
+  height: 60px;
+}
+
+header > section.top_header > a {
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+}
+
+header > section.top_header > a > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+header > section.bottom_header {
+  width: 100%;
+  height: 132px;
+  padding: 16px 24px 0 24px;
+}
+
+header > section.bottom_header > section.bottom_top_header {
+  width: 100%;
+  height: 66px;
+  padding-bottom: 10px;
+}
+
+header
+  > section.bottom_header
+  > section.bottom_top_header
+  > section.right_side {
+  width: 87%;
+  height: 100%;
+  display: inline-block;
+}
+
+header
+  > section.bottom_header
+  > section.bottom_top_header
+  > section.right_side
+  > div.logo {
+  width: 112px;
+  height: 100%;
+  display: inline-block;
+}
+
+header
+  > section.bottom_header
+  > section.bottom_top_header
+  > section.right_side
+  > div.logo
+  > svg {
+  width: 100%;
+  height: 100%;
+  vertical-align: middle;
+}
+
+header
+  > section.bottom_header
+  > section.bottom_top_header
+  > section.right_side
+  > div.searchbar {
+  width: 625px;
+  height: 100%;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 36px;
+}
+
+header
+  > section.bottom_header
+  > section.bottom_top_header
+  > section.right_side
+  > div.searchbar
+  > form {
+  width: 100%;
+  height: 100%;
+}
+
+header
+  > section.bottom_header
+  > section.bottom_top_header
+  > section.right_side
+  > div.searchbar
+  > form
+  > input {
+  width: 100%;
+  height: 100%;
+  padding: 0 24px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+  background-color: rgb(240, 240, 240);
+  transition: 200ms;
+}
+
+header
+  > section.bottom_header
+  > section.bottom_top_header
+  > section.right_side
+  > div.searchbar
+  > form
+  > input:focus {
+  background-color: rgb(252, 252, 252);
+}
+
+header
+  > section.bottom_header
+  > section.bottom_top_header
+  > section.right_side
+  > div.searchbar
+  > form
+  > input::placeholder {
+  font-size: 16px;
+}
+
+header > section.bottom_header > section.bottom_top_header > section.left_side {
+  width: 225px;
+  height: 40px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+header
+  > section.bottom_header
+  > section.bottom_top_header
+  > section.left_side
+  > div.login {
+  display: inline-block;
+  width: 160px;
+  height: 100%;
+  padding: 0 24px;
+  border: 1px solid gray;
+  border-radius: 8px;
+  text-align: center;
+  line-height: 40px;
+  font-size: 16px;
+  font-family: yekanbakh;
+  cursor: pointer;
+}
+
+header
+  > section.bottom_header
+  > section.bottom_top_header
+  > section.left_side
+  > div.shop {
+  display: inline-block;
+  border: 1px solid gray;
+  padding: 8px;
+  border-radius: 8px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+header
+  > section.bottom_header
+  > section.bottom_top_header
+  > section.left_side
+  > div.shop
+  > svg {
+  vertical-align: middle;
+}
+
+header > section.bottom_header > nav {
+  width: 100%;
+  height: 40px;
+}
+
+header > section.bottom_header > nav > ul {
+  width: 100%;
+  height: 100%;
+}
+
+header > section.bottom_header > nav > ul > li {
+  display: inline-block;
+  line-height: 40px;
+  width: 8%;
+  margin-right: 22px;
+}
+
+header > section.bottom_header > nav > ul > li > a {
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+  font-size: 14px;
+  color: rgb(102, 102, 102);
+}
+
+header > section.bottom_header > nav > ul > li > a > svg {
+  vertical-align: middle;
+}
+header > section.bottom_header > nav > ul > li > a >span{
+  font-weight: 500;
+  font-family: yekanbakhbb;
+  font-size: 14px;
+  margin-right: 8px;
+}

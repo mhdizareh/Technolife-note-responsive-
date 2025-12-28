@@ -1,0 +1,27 @@
+@import url(./settings.css);
+@import url(./home/header.css);
+@import url(./home/slider.css);
+@import url(./home/banner.css);
+@import url(./home/storyline.css);
+@import url(./home/off-product.css);
+@import url(./home/triple-banners.css);
+@import url(./home/top-product.css);
+@import url(./home/brands-product.css);
+@import url(./home/laptop-products.css);
+@import url(./home/laptop-brands.css);
+@import url(./home/twin-banners.css);
+@import url(./home/tools-products.css);
+@import url(./home/top-handsfree.css);
+@import url(./home/Famous-brands.css);
+@import url(./home/computer-products.css);
+@import url(./home/homemade-items.css);
+@import url(./home/accessories-products.css);
+@import url(./home/homemade-products.css);
+@import url(./home/weblog.css);
+@import url(./home/introduction-section.css);
+@import url(./home/footer.css);
+
+
+
+@import url(./organizational-purchase/organizational-purchase-main.css);
+@import url(./giftcart/giftcart-main.css);

@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: yekanBakh;
+}
+html {
+  font-family: yekanBakh;
+}
+
+main {
+  width: 100%;
+}
+
+@font-face {
+  font-family: yekanBakh;
+  src: url(../fonts/Yekan\ Bakh\ FaNum\ 04\ Regular.woff);
+}
+@font-face {
+  font-family: yekanBakhEn;
+  src: url(../fonts/YekanBakh-Regular.woff2);
+}
+@font-face {
+  font-family: yekanbakhbb;
+  src: url(../fonts/Yekan\ Bakh\ FaNum\ 05\ Medium.woff);
+}
+@font-face {
+  font-family: IRANYekanXVF;
+  src: url(../fonts/IRANYekanXVF.woff);
+}
+@font-face {
+  font-family: iranyekan;
+  src: url(../fonts/Yekan.woff);
+}
+@font-face {
+  font-family: yekanbakh;
+  src: url(../fonts/Yekan\ Bakh\ FaNum\ 04\ Regular.woff);
+}
+@font-face {
+  font-family: yekanbakh1;
+  src: url(../fonts/Yekan\ Bakh\ FaNum\ 05\ Medium.woff);
+}
+@font-face {
+  font-family: yekanbakh2;
+  src: url(../fonts/Yekan\ Bakh\ FaNum\ 06\ Bold.woff);
+}
+@font-face {
+  font-family: yekanbakh3;
+  src: url(../fonts/Yekan\ Bakh\ FaNum\ 07\ Heavy\ \(1\).woff);
+}
+@font-face {
+  font-family: yekanbakh4;
+  src: url(../fonts/YekanBakh-Regular.woff2);
+}
+@font-face {
+  font-family: iranyekan;
+  src: url(../fonts/IRANYekanXVF.woff);
+}

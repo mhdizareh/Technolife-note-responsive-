@@ -1,0 +1,666 @@
+section.off-product {
+  width: 1600px;
+  height: 480px;
+  margin: 52px auto;
+  padding: 12px;
+  padding-bottom: 24px;
+  border: 1px solid #ffd7d9;
+  position: relative;
+  border-radius: 20px;
+}
+section.off-product > div.off-product-header {
+  width: 1574px;
+  height: 53px;
+  margin-bottom: 16px;
+  position: relative;
+  display: block;
+  font-weight: 400;
+}
+section.off-product > div.off-product-header > div.off-product-main {
+  width: 100%;
+  height: 53px;
+  padding-left: 24px;
+  padding-right: 24px;
+  background-color: #a2191f;
+  border-radius: 8px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  align-items: center;
+  white-space: nowrap;
+  overflow: hidden;
+}
+section.off-product > div.off-product-header > div.off-product-main > h4 {
+  width: 1403.63px;
+  height: 32px;
+  font-size: 24px;
+  line-height: 32px;
+  color: #ffffff;
+  font-weight: 600;
+  text-align: right;
+  padding-right: 8px;
+  font-family: yekanbakh;
+  font-style: normal;
+  font-size-adjust: none;
+  display: inline-block;
+  overflow: hidden;
+  position: relative;
+  top: 3px;
+}
+section.off-product > div.off-product-header > div.off-product-main > a {
+  display: inline-block;
+  width: 110.38px;
+  height: 32px;
+}
+section.off-product
+  > div.off-product-header
+  > div.off-product-main
+  > a
+  > div.off-product-link {
+  width: 100%;
+  height: 32px;
+  white-space: nowrap;
+  position: relative;
+}
+section.off-product
+  > div.off-product-header
+  > div.off-product-main
+  > a
+  > div.off-product-link
+  > p {
+  font-size: 18px;
+  line-height: 28px;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  width: 78.38px;
+  height: 28px;
+  display: inline-block;
+  position: absolute;
+  top: 6px;
+}
+section.off-product
+  > div.off-product-header
+  > div.off-product-main
+  > a
+  > div.off-product-link
+  > svg {
+  display: inline-block;
+  position: absolute;
+  right: 80px;
+  top: 2px;
+}
+/* End of header */
+
+/* start main */
+section.off-product > div.off-product-main {
+  width: 1574px;
+  height: 374px;
+  padding-top: 16px;
+}
+section.off-product > div.off-product-main > div.off-product-slider {
+  width: 100%;
+  height: 358px;
+  padding-right: 18px;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  z-index: 1;
+  box-sizing: content-box;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide {
+  width: 247px !important;
+  height: 358px;
+  font-family: yekanbakhe;
+  margin-left: 15px;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide {
+  width: 246px;
+  height: 358px;
+  padding-left: 10px;
+  justify-content: center;
+  position: relative;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item {
+  width: 186px;
+  height: 358px;
+  margin: auto;
+  align-items: center;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.time {
+  width: 186px;
+  height: 20px;
+  margin-bottom: 16px;
+  font-family: yekanBakh;
+  display: block;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.time
+  > div.time-head {
+  width: 186px;
+  height: 22px;
+  padding-top: 2px;
+  justify-content: space-between;
+  align-items: center;
+  white-space: nowrap;
+  position: relative;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.time
+  > div.time-head
+  > p {
+  width: 42px;
+  height: 20px;
+  line-height: 20px !important;
+  font-size: 15px;
+  font-weight: 600;
+  overflow: hidden;
+  color: #a2191f;
+  font-family: yekanBakh;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.time
+  > div.time-head
+  > time.timer {
+  width: auto;
+  line-height: 20px !important;
+  font-size: 18px;
+  font-weight: 600;
+  color: #a2191f;
+  white-space: nowrap;
+  position: absolute;
+  top: 2px;
+  right: 119px;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.time
+  > div.time-bottom {
+  width: 186px;
+  height: 4px;
+  margin-top: 5px;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.time
+  > div.time-bottom
+  > div.time-line {
+  width: 186px;
+  height: 4px;
+  background-color: #da1e28;
+  border-radius: 10px;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > a {
+  display: inline-block;
+  width: 186px;
+  height: 186px;
+  background-color: cornflowerblue;
+  position: relative;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > a
+  > div.a-full {
+  width: 186px;
+  height: 186px;
+  padding-top: 100%;
+  position: relative;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > a
+  > div.a-full
+  > div.a-full-full {
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  position: absolute;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > a
+  > div.a-full
+  > div.a-full-full
+  > img {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  vertical-align: middle;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.caption {
+  width: 186px;
+  height: 136px;
+  position: absolute;
+  bottom: 0.1px;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.caption
+  > div.caption-area {
+  width: 186px;
+  height: 66px;
+  padding-top: 16px;
+  justify-content: center;
+  align-items: center;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.caption
+  > div.caption-area
+  > a {
+  width: 186px;
+  height: 50px;
+  color: #000002;
+  line-height: 27px;
+  font-size: 15px;
+  letter-spacing: -0.5px;
+  font-weight: 550;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.caption
+  > div.caption-price {
+  width: 186px;
+  height: 70px;
+  padding-top: 24px;
+  justify-content: flex-end;
+  align-items: flex-end;
+  font-family: yekanBakh;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.caption
+  > div.caption-price
+  > div.price {
+  width: 186px;
+  height: 46px;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.caption
+  > div.caption-price
+  > div.price
+  > div.price-area {
+  width: 186px;
+  height: 28px;
+  align-items: center;
+  vertical-align: middle;
+  position: relative;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.caption
+  > div.caption-price
+  > div.price
+  > div.price-area
+  > div.off {
+  width: 32px;
+  height: 20px;
+  min-width: 28px;
+  padding-left: 4px;
+  padding-right: 4px;
+  background-color: rgb(218, 30, 40);
+  border-radius: 3px;
+  align-items: center;
+  position: absolute;
+  top: 4px;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.caption
+  > div.caption-price
+  > div.price
+  > div.price-area
+  > div.off
+  > svg {
+  text-align: right;
+  width: 11;
+  position: relative;
+  left: 8px;
+  color: #ffffff;
+  font-weight: 600;
+  fill: #ffffff;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.caption
+  > div.caption-price
+  > div.price
+  > div.price-area
+  > div.off
+  > span {
+  width: 13;
+  height: 20;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  color: #ffffff;
+  position: absolute;
+  left: 4px;
+  top: 1px;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.caption
+  > div.caption-price
+  > div.price
+  > div.price-area
+  > div.amount {
+  width: 116px;
+  height: 28px;
+  align-items: center;
+  position: relative;
+  right: 70px;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.caption
+  > div.caption-price
+  > div.price
+  > div.price-area
+  > div.amount
+  > p {
+  font-size: 20px;
+  line-height: 28px;
+  color: #000002;
+  font-weight: 600;
+  margin: 0;
+  position: absolute;
+  right: 0;
+  top: 2px;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.caption
+  > div.caption-price
+  > div.price
+  > div.price-area
+  > div.amount
+  > span {
+  width: 26px;
+  height: 16px;
+  font-weight: 600;
+  font-family: yekanBakh;
+  color: #000002;
+  margin-right: 4px;
+  font-size: 12px;
+  line-height: 16px !important;
+  position: absolute;
+  left: 0;
+  top: 7px;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.caption
+  > div.caption-price
+  > div.price
+  > div.real-price {
+  width: 186px;
+  height: 24px;
+  align-items: center;
+  position: relative;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.caption
+  > div.caption-price
+  > div.price
+  > div.real-price
+  > div.price-area {
+  width: 100px;
+  height: 24px;
+  align-items: center;
+  position: absolute;
+  left: 0px;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.caption
+  > div.caption-price
+  > div.price
+  > div.real-price
+  > div.price-area
+  > p {
+  font-size: 16px;
+  line-height: 24px;
+  text-align: right;
+  text-decoration-line: line-through;
+  color: rgb(145 158 188 / 1);
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.slide-item
+  > div.caption
+  > div.caption-price
+  > div.price
+  > div.real-price
+  > div.price-area
+  > span {
+  display: inline-block;
+  width: 26px;
+  height: 16px;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 16px;
+  margin-right: 4px;
+  font-family: yekanBakh;
+  color: rgb(145 158 188 / 1);
+  position: absolute;
+  top: 2px;
+  left: 0px;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > section.slide
+  > div.line {
+  width: 1px;
+  height: 320px;
+  background-color: rgb(211 216 228 / 1);
+  position: absolute;
+  top: 54px;
+  left: 0px;
+}
+section.off-product
+  > div.off-product-main
+  > div.off-product-slider
+  > div.swiper-button-prev {
+  width: 36px;
+  height: 36px;
+  background-color: #fff;
+  position: absolute;
+  left: 14px;
+  z-index: 50;
+  box-shadow: 0 0 14px -3px rgba(0, 0, 0, 0.22) !important ;
+  border-radius: 50%;
+  cursor: pointer;
+  align-items: center;
+}
+
+div.swiper-button-prev > svg {
+  fill: none;
+  color: #1b3570;
+}
+
+div.swiper-button-next {
+  width: 36px;
+  height: 36px;
+  background-color: #fff;
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  z-index: 50;
+  box-shadow: 0 0 14px -3px rgba(0, 0, 0, 0.22) !important;
+  border-radius: 50%;
+  cursor: pointer;
+  align-items: center;
+  z-index: 999999;
+} 

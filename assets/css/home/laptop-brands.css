@@ -1,0 +1,127 @@
+section.top-laptop {
+  width: 1600px;
+  height: 256px;
+  margin: 62px auto;
+  position: relative;
+}
+section.top-laptop > h2 {
+  width: 1600px;
+  height: 24px;
+  position: absolute;
+  font-size: 26px;
+  color: rgb(0 0 2 / 1);
+  line-height: 24px;
+  font-weight: 600;
+  text-align: center;
+  font-family: yekanBakh;
+}
+section.top-laptop > ul.best-laptop {
+  width: 100%;
+  height: 232px;
+  padding-top: 24px;
+  position: relative;
+}
+section.top-laptop > ul.best-laptop > li.laptop1 {
+  width: 180px;
+  height: 208px;
+  align-items: center;
+  position: absolute;
+  right: 258px;
+  margin-left: 46px;
+}
+section.top-laptop > ul.best-laptop > li.laptop2 {
+  width: 180px;
+  height: 208px;
+  align-items: center;
+  position: absolute;
+  right: 484px;
+  margin-left: 46px;
+}
+section.top-laptop > ul.best-laptop > li.laptop3 {
+  width: 180px;
+  height: 208px;
+  align-items: center;
+  position: absolute;
+  right: 710px;
+  margin-left: 46px;
+}
+section.top-laptop > ul.best-laptop > li.laptop4 {
+  width: 180px;
+  height: 208px;
+  align-items: center;
+  position: absolute;
+  right: 936px;
+  margin-left: 46px;
+}
+section.top-laptop > ul.best-laptop > li.laptop5 {
+  width: 180px;
+  height: 208px;
+  align-items: center;
+  position: absolute;
+  left: 258px;
+}
+section.top-laptop > ul.best-laptop > li.laptop1 > img {
+  width: 180px;
+  height: 180px;
+  cursor: pointer;
+  vertical-align: middle;
+}
+section.top-laptop > ul.best-laptop > li.laptop3 > img {
+  width: 180px;
+  height: 180px;
+  cursor: pointer;
+  vertical-align: middle;
+}
+section.top-laptop > ul.best-laptop > li.laptop1 > a {
+  color: rgb(0 0 2 / 1);
+  font-size: 18px;
+  line-height: 28px;
+  text-align: center;
+  font-weight: 500;
+  font-family: yekanBakh;
+  position: relative;
+  right: 54.5px;
+}
+section.top-laptop > ul.best-laptop > li.laptop2 > a {
+  color: rgb(0 0 2 / 1);
+  font-size: 18px;
+  line-height: 28px;
+  text-align: center;
+  font-weight: 500;
+  font-family: yekanBakh;
+  position: relative;
+  right: 74px;
+  bottom: 10px;
+}
+section.top-laptop > ul.best-laptop > li.laptop3 > a {
+  color: rgb(0 0 2 / 1);
+  font-size: 18px;
+  line-height: 28px;
+  text-align: center;
+  font-weight: 500;
+  font-family: yekanBakh;
+  position: relative;
+  right: 70px;
+}
+section.top-laptop > ul.best-laptop > li.laptop4 > a {
+  color: rgb(0 0 2 / 1);
+  font-size: 18px;
+  line-height: 28px;
+  text-align: center;
+  font-weight: 500;
+  font-family: yekanBakh;
+  position: relative;
+  right: 82px;
+  bottom: 10px;
+}
+section.top-laptop > ul.best-laptop > li.laptop5 > a {
+  color: rgb(0 0 2 / 1);
+  font-size: 18px;
+  line-height: 28px;
+  text-align: center;
+  font-weight: 500;
+  font-family: yekanBakh;
+  position: relative;
+  right: 76px;
+  bottom: 10px;
+}

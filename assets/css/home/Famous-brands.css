@@ -1,0 +1,149 @@
+section.famous-brands {
+  width: 1600px;
+  height: 140px;
+  margin: 62px auto;
+  border: 2px solid rgb(211 216 228 / 1);
+  border-radius: 20px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+section.famous-brands > div.brand {
+  width: 214px;
+  height: 136px;
+  background-image: linear-gradient(90deg, #0079b1, #1b3570);
+  display: inline-block;
+  padding-top: 32px;
+  padding-bottom: 26px;
+  padding-left: 42px;
+  padding-right: 42px;
+  border-top-right-radius: 18px;
+  border-bottom-right-radius: 18px;
+  align-items: center;
+  position: relative;
+}
+section.famous-brands > div.brand > svg {
+  display: inline-block;
+  z-index: 5;
+  position: absolute;
+  right: 88px;
+}
+section.famous-brands > div.brand > p {
+  display: inline-block;
+  width: 130px;
+  height: 25px;
+  position: absolute;
+  right: 42px;
+  bottom: 45px;
+  color: rgb(255 255 255 / 1);
+  font-weight: 700;
+  font-size: 22px;
+}
+section.famous-brands > div.items {
+  width: 1382px;
+  height: 136px;
+  overflow: hidden;
+  position: relative;
+  display: inline-block;
+  right: -3px;
+}
+section.famous-brands > div.items > div.mySwiper {
+  display: inline-block;
+}
+section.famous-brands > div.items > div.mySwiper > div.swiper-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition-property: transform;
+  box-sizing: content-box;
+  transition-duration: 0ms;
+  transform: translate3d(0px, 0px, 0px);
+}
+section.famous-brands
+  > div.items
+  > div.mySwiper
+  > div.swiper-wrapper
+  > div.swiper-slide {
+  width: 212px !important;
+  height: 136px;
+  position: relative;
+}
+section.famous-brands
+  > div.items
+  > div.mySwiper
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > div.full {
+  width: 217px;
+  height: 88px;
+  margin-top: 24px;
+  margin-bottom: 24px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-color: rgb(145 158 188 / 1);
+  border-left: 1px solid rgb(145 158 188 / 1);
+  border-left-width: 1px;
+}
+section.famous-brands
+  > div.items
+  > div.mySwiper
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > div.full
+  > a {
+  width: 196px;
+  height: 88px;
+  padding-left: 40px;
+  padding-right: 40px;
+  display: block;
+}
+section.famous-brands
+  > div.items
+  > div.mySwiper
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > div.full
+  > a
+  > div.img {
+  width: 116px;
+  height: 88px;
+  position: absolute;
+}
+section.famous-brands
+  > div.items
+  > div.mySwiper
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > div.full
+  > a
+  > div.img
+  > img {
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+section.famous-brands > div.items > div.mySwiper > div.swiper-button-next {
+  width: 36px;
+  height: 36px;
+  background-color: #fff;
+  position: absolute;
+  left: 10px !important;
+  z-index: 99999;
+  box-shadow: 0 0 14px -3px rgba(0, 0, 0, 0.22) !important ;
+  border-radius: 50%;
+  cursor: pointer;
+  align-items: center;
+}
+section.famous-brands > div.items > div.mySwiper > div.swiper-button-prev {
+  width: 36px;
+  height: 36px;
+  background-color: #fff;
+  position: absolute;
+  left: 14px;
+  z-index: 9999;
+  box-shadow: 0 0 14px -3px rgba(0, 0, 0, 0.22) !important ;
+  border-radius: 50%;
+  cursor: pointer;
+  align-items: center;
+}

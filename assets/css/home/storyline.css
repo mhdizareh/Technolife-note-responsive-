@@ -1,0 +1,81 @@
+section.storyline {
+  width: 84%;
+  height: 172px;
+  margin: 52px auto;
+}
+
+section.storyline > div.swiper > div.swiper-wrapper > div.swiper-slide > a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding-top: 12px;
+}
+
+section.storyline
+  > div.swiper
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > a
+  > img {
+  width: 112px;
+  height: 112px;
+  margin: 0 auto;
+  border: 2px solid gray;
+  border-radius: 50%;
+  outline: 2px solid rgb(48, 124, 224);
+  outline-offset: 4px;
+  transition: 200ms;
+}
+
+section.storyline > div.swiper > div.swiper-wrapper > div.swiper-slide > a > p {
+  margin-top: 20px;
+  color: rgb(27 53 112 / 1);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  font-family: yekanbakhbb;
+
+}
+
+section.storyline
+  > div.swiper
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > a
+  > img:hover {
+  outline: 4px solid rgb(48, 124, 224);
+}
+section.storyline
+  > div.swiper>
+div.swiper-button-prev {
+  width: 36px;
+  height: 36px;
+  background-color: #fff;
+  position: absolute;
+  left: 14px;
+  z-index: 50;
+  box-shadow: 0 0 14px -3px rgba(0, 0, 0, 0.22) !important ;
+  border-radius: 50%;
+  cursor: pointer;
+  align-items: center;
+}
+
+div.swiper-button-prev > svg {
+  fill: none;
+  color: #1b3570;
+}
+
+div.swiper-button-next {
+  width: 36px;
+  height: 36px;
+  background-color: #fff;
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  z-index: 50;
+  box-shadow: 0 0 14px -3px rgba(0, 0, 0, 0.22) !important;
+  border-radius: 50%;
+  cursor: pointer;
+  align-items: center;
+  z-index: 999999;
+} 

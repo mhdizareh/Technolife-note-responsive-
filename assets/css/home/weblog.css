@@ -1,0 +1,199 @@
+section.weblog {
+  width: 1600px;
+  height: 356px;
+  margin: 62px auto;
+  padding-top: 32px;
+  border: 1px solid rgb(34 60 120 / 1);
+  border-radius: 20px;
+}
+section.weblog > div.full {
+  width: 1598px;
+  height: 322px;
+  position: relative;
+}
+section.weblog > div.full > div.head {
+  width: 1598px;
+  height: 32px;
+  padding-left: 42px;
+  padding-right: 42px;
+}
+section.weblog > div.full > div.head > h2 {
+  line-height: 32px;
+  font-size: 22px;
+  color: rgb(0 0 2 / 1);
+  font-family: yekanBakh;
+  display: inline-block;
+}
+section.weblog > div.full > div.head > a {
+  display: inline-block;
+  width: 154px;
+  height: 32px;
+  position: absolute;
+  left: 42px;
+}
+section.weblog > div.full > div.head > a > div.text {
+  width: 100%;
+  height: 100%;
+}
+section.weblog > div.full > div.head > a > div.text > p {
+  font-size: 16px;
+  line-height: 32px;
+  color: rgb(34 60 120 / 1);
+  font-weight: 600;
+  position: absolute;
+  right: 5px;
+}
+section.weblog > div.full > div.head > a > div.text > svg {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+}
+/* start of main */
+section.weblog > div.full > div.main {
+  width: 1598px;
+  height: 290px;
+  padding-top: 48px;
+  padding-bottom: 42px;
+}
+section.weblog > div.full > div.main > div.weblog-products {
+  width: 1598px;
+  height: 200px;
+  padding-right: 40px;
+}
+section.weblog
+  > div.full
+  > div.main
+  > div.weblog-products
+  > div.swiper-wrapper
+  > div.swiper-slide {
+  width: 279px !important;
+  height: 200px;
+  margin-left: 40px;
+  position: relative;
+}
+section.weblog
+  > div.full
+  > div.main
+  > div.weblog-products
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > div.full {
+  width: 250px;
+  height: 200px;
+  display: block;
+  background-color: rgb(51 51 51 / 1);
+  border-top-left-radius: 0.25rem;
+  border-top-right-radius: 0.25rem;
+  border-bottom-right-radius: 10px;
+  border-bottom-left-radius: 10px;
+  margin: 0px auto;
+}
+section.weblog
+  > div.full
+  > div.main
+  > div.weblog-products
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > div.full
+  > a {
+  display: inline-block;
+  width: 250px;
+  height: 140px;
+}
+section.weblog
+  > div.full
+  > div.main
+  > div.weblog-products
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > div.full
+  > a
+  > div.img {
+  width: 100%;
+  height: 100%;
+}
+section.weblog
+  > div.full
+  > div.main
+  > div.weblog-products
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > div.full
+  > a
+  > div.img
+  > img {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+section.weblog
+  > div.full
+  > div.main
+  > div.weblog-products
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > div.full
+  > div.caption {
+  display: inline-block;
+  width: 250px;
+  height: 60px;
+  padding-right: 16px;
+  padding-left: 52px;
+  padding-bottom: 12px;
+  padding-top: 12px;
+  line-height: 18px;
+  position: absolute;
+  bottom: 0px;
+  left: 15px;
+}
+
+section.weblog
+  > div.full
+  > div.main
+  > div.weblog-products
+  > div.swiper-wrapper
+  > div.swiper-slide
+  > div.full
+  > div.caption
+  > a.caption {
+  color: rgb(255 255 255 / 1);
+  text-align: right;
+  font-size: 13px;
+  letter-spacing: -0.5px;
+  font-weight: 500;
+  line-height: 16px;
+  font-family: yekanBakhEn;
+}
+
+section.weblog
+  > div.full
+  > div.main
+  > div.weblog-products
+  > div.swiper-button-next {
+  width: 36px;
+  height: 36px;
+  background-color: #fff;
+  position: absolute;
+  left: 10px !important;
+  z-index: 50;
+  box-shadow: 0 0 14px -3px rgba(0, 0, 0, 0.22) !important ;
+  border-radius: 50%;
+  cursor: pointer;
+  align-items: center;
+}
+section.weblog
+  > div.full
+  > div.main
+  > div.weblog-products
+  > div.swiper-button-prev {
+  width: 36px;
+  height: 36px;
+  background-color: #fff;
+  position: absolute;
+  left: 14px;
+  z-index: 50;
+  box-shadow: 0 0 14px -3px rgba(0, 0, 0, 0.22) !important ;
+  border-radius: 50%;
+  cursor: pointer;
+  align-items: center;
+}
